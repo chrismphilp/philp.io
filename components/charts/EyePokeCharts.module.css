@@ -5,6 +5,7 @@
   --track: #e2ded1;
   --comparison: #737f77;
   --focus: #9f412b;
+  --pie-neutral: #c3bbaf;
   margin: 2.3rem 0;
   padding: clamp(18px, 3.8vw, 32px);
   background: var(--surface);
@@ -23,6 +24,7 @@
   --track: #514e44;
   --comparison: #a0b0a3;
   --focus: #ffa68b;
+  --pie-neutral: #827f78;
 }
 .figure .caption {
   margin: 0 0 1.5rem;
@@ -50,51 +52,54 @@
 .subtitle {
   margin-top: 0.45rem;
 }
-.row + .row {
-  margin-top: 1rem;
+.pieLayout {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 14rem), 1fr));
+  align-items: center;
+  gap: 1.25rem;
 }
-.barLabel {
-  display: flex;
-  justify-content: space-between;
+.pie {
+  width: min(100%, 12rem);
+  aspect-ratio: 1;
+  border-radius: 50%;
+  justify-self: center;
+}
+.figure .pieLegend {
+  margin: 0;
+}
+.pieLegend > div {
+  display: grid;
+  grid-template-columns: 1fr auto;
   align-items: baseline;
-  gap: 0.65rem;
+  gap: 0.7rem;
+  padding-block: 0.6rem;
+  border-bottom: 1px solid var(--track);
 }
-.barLabel small {
-  display: block;
-  color: var(--muted);
-  font-size: 0.78rem;
+.figure .pieLegend dt,
+.figure .pieLegend dd {
+  margin: 0;
+  color: var(--ink);
 }
-.value {
-  font:
-    500 1.55rem/1.1 var(--font-spectral),
-    Georgia,
-    serif;
-  letter-spacing: -0.035em;
+.pieLegend dt {
+  display: grid;
+  grid-template-columns: auto 1fr;
+  gap: 0.55rem;
+  font-weight: 400;
 }
-.row[data-highlight='true'] .value {
-  color: var(--focus);
+.pieLegend dd {
+  font-weight: 650;
 }
-.track {
-  background: var(--track);
-}
-.track {
-  height: 8px;
-  margin-top: 0.45rem;
-}
-.track span {
-  display: block;
-  height: 100%;
-  background: var(--comparison);
-}
-.row[data-highlight='true'] .track span {
-  background: var(--focus);
+.pieSwatch {
+  width: 0.75rem;
+  height: 0.75rem;
+  margin-top: 0.3em;
 }
 .note {
   border-top: 1px solid var(--track);
   padding-top: 0.8rem;
   margin-top: 1.25rem;
 }
-.winPlot {
+.columnPlot {
   position: relative;
   display: flex;
   align-items: flex-end;
@@ -110,7 +115,7 @@
   text-align: center;
   background: var(--comparison);
 }
-.column:last-child {
+.column[data-highlight='true'] {
   background: var(--focus);
 }
 .column b,
@@ -126,6 +131,67 @@
 .column span {
   top: calc(100% + 5px);
   font-size: 0.84rem;
+}
+.gloveChart {
+  container-type: inline-size;
+}
+.gloveKey {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  font-size: 0.82rem;
+}
+.gloveKey::before {
+  content: '';
+  width: 0.75rem;
+  height: 0.75rem;
+  background: var(--focus);
+}
+.glovePlot {
+  display: grid;
+  grid-auto-flow: column;
+  grid-auto-columns: minmax(0, 1fr);
+  grid-template-rows: 100%;
+  justify-items: center;
+  margin: 1.25rem 0 2.2rem 1.65rem;
+}
+.glovePlot .column {
+  width: 60%;
+  max-width: 3.5rem;
+}
+.glovePlot small {
+  font: inherit;
+}
+.glovePlot .column span {
+  white-space: nowrap;
+  font-size: 0.75rem;
+}
+@container (max-width: 19rem) {
+  .glovePlot {
+    margin-bottom: 3.2rem;
+  }
+  .glovePlot small {
+    display: block;
+  }
+}
+.counts {
+  font-size: 0.82rem;
+}
+.counts summary {
+  cursor: pointer;
+}
+.counts table {
+  color: inherit;
+  margin: 0.75rem 0 0;
+  font: inherit;
+}
+.counts :is(th, td) {
+  color: inherit;
+  padding: 0.25rem 0;
+  text-align: right;
+}
+.counts th:first-child {
+  text-align: left;
 }
 .annual {
   container-type: inline-size;
@@ -165,6 +231,13 @@
   fill: none;
   stroke: var(--focus);
   stroke-width: 2.5px;
+  vector-effect: non-scaling-stroke;
+}
+.trendLine {
+  stroke: var(--muted);
+  stroke-width: 2.5px;
+  stroke-dasharray: 0.1 6;
+  stroke-linecap: round;
   vector-effect: non-scaling-stroke;
 }
 .year {
