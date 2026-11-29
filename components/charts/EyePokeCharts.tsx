@@ -52,40 +52,67 @@ function BarRow({
   );
 }
 
-// [Affected bouts, appearances, fighters sharing this rate] from per_fighter_main_card.
-const rateGroups = [
-  [1, 1, 11],
-  [4, 7, 1],
+// Exact counts from per_fighter_main_card: [bouts with an attributed poke, main-card bouts, fighters].
+const fighterGroups = [
+  [0, 1, 249],
+  [1, 1, 10],
+  [0, 2, 107],
   [1, 2, 8],
-  [2, 5, 3],
-  [3, 8, 3],
-  [1, 3, 7],
-  [2, 7, 4],
-  [1, 4, 11],
-  [2, 9, 1],
+  [2, 2, 1],
+  [0, 3, 72],
+  [1, 3, 5],
+  [0, 4, 58],
+  [1, 4, 10],
+  [0, 5, 49],
   [1, 5, 10],
+  [2, 5, 3],
+  [0, 6, 32],
   [1, 6, 9],
-  [1, 7, 6],
+  [2, 6, 2],
+  [0, 7, 24],
+  [1, 7, 5],
+  [2, 7, 4],
+  [4, 7, 1],
+  [0, 8, 18],
   [1, 8, 5],
+  [2, 8, 1],
+  [3, 8, 3],
+  [0, 9, 11],
   [1, 9, 5],
+  [2, 9, 1],
+  [0, 10, 5],
   [1, 10, 1],
+  [0, 11, 2],
   [1, 11, 1],
+  [0, 12, 1],
   [1, 12, 1],
-  [0, 1, 629],
+  [2, 14, 1],
+  [0, 16, 1],
 ];
-const fighterRates = rateGroups.flatMap(([affected, appearances, fighters]) =>
-  Array<number>(fighters).fill(affected / appearances),
-);
+const minimumAppearances = 3;
+const fighterRates = fighterGroups
+  .filter(([, appearances]) => appearances >= minimumAppearances)
+  .flatMap(([affected, appearances, fighters]) =>
+    Array<number>(fighters).fill(affected / appearances),
+  )
+  .sort((a, b) => b - a);
 const reportedRates = fighterRates.filter((rate) => rate > 0);
 const ganeRate = 3 / 8;
 const ganeIndex = fighterRates.indexOf(ganeRate);
+const tiedWithGane = fighterRates.filter((rate) => rate === ganeRate).length - 1;
+const rankTickStep = 20;
+const rankAxisMax = Math.ceil((100 * fighterRates[0]) / rankTickStep) * rankTickStep;
+const rankTicks = Array.from(
+  { length: 1 + rankAxisMax / rankTickStep },
+  (_, i) => i * rankTickStep,
+);
 
 function RankedBars({ count }: { count: number }) {
-  // The full-field scale reserves a position for each of the 629 zero-height bars.
+  // The full-field scale reserves a position for every eligible fighter with no reported poke.
   return (
     <svg
       className={styles.rankedBars}
-      viewBox={`0 0 ${count} 100`}
+      viewBox={`0 0 ${count} ${rankAxisMax}`}
       preserveAspectRatio="none"
       aria-hidden="true"
     >
@@ -93,7 +120,7 @@ function RankedBars({ count }: { count: number }) {
         <rect
           key={index}
           x={index + 0.08}
-          y={100 * (1 - rate)}
+          y={rankAxisMax - 100 * rate}
           width="0.84"
           height={100 * rate}
           fill={index === ganeIndex ? 'var(--focus)' : 'var(--comparison)'}
@@ -106,14 +133,23 @@ function RankedBars({ count }: { count: number }) {
 export function FighterComparisonChart() {
   return (
     <figure className={styles.figure} aria-label="Fighter comparison">
-      <div className={styles.zoomLabel}>The 87 fighters with a reported poke</div>
+      <div className={styles.zoomLabel}>
+        {`${reportedRates.length} fighters had an eye poke attributed to them`}
+      </div>
+      <div className={styles.subtitle}>
+        {`Percentage of each fighter’s main-card bouts (fighters with a minimum of ${minimumAppearances} bouts)`}
+      </div>
       <div
         className={styles.rankedPlot}
         role="img"
-        aria-label="Ciryl Gane had three reported bouts in eight appearances, or 37.5%. Twenty-three fighters had a higher rate and two tied."
+        aria-label={`Ciryl Gane had an eye poke attributed to him in 3 of 8 main-card bouts (37.5%). Among ${fighterRates.length} fighters with at least ${minimumAppearances} appearances, ${ganeIndex} had a higher rate and ${tiedWithGane} others tied him.`}
       >
-        {[0, 50, 100].map((percent) => (
-          <div key={percent} className={styles.guide} style={{ top: 100 - percent + '%' }}>
+        {rankTicks.map((percent) => (
+          <div
+            key={percent}
+            className={styles.guide}
+            style={{ top: (1 - percent / rankAxisMax) * 100 + '%' }}
+          >
             <span>{percent}%</span>
           </div>
         ))}
@@ -122,7 +158,7 @@ export function FighterComparisonChart() {
           className={styles.ganeMarker}
           style={{
             left: ((ganeIndex + 0.5) / reportedRates.length) * 100 + '%',
-            bottom: ganeRate * 100 + '%',
+            bottom: ((100 * ganeRate) / rankAxisMax) * 100 + '%',
           }}
         >
           <span>
@@ -131,12 +167,14 @@ export function FighterComparisonChart() {
         </div>
       </div>
       <div className={styles.fullField}>
-        <div className={styles.zoomLabel}>Full field · 716 fighters</div>
+        <div className={styles.zoomLabel}>
+          Full field · {fighterRates.length} eligible fighters
+        </div>
         <div className={styles.overview} aria-hidden="true">
           <RankedBars count={fighterRates.length} />
         </div>
         <span className={styles.subtitle}>
-          The 629 fighters on the flat part of the chart had no reported pokes.
+          {`The ${fighterRates.length - reportedRates.length} fighters on the flat part of the chart had no eye pokes attributed to them.`}
         </span>
       </div>
     </figure>
