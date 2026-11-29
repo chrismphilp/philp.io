@@ -1,0 +1,255 @@
+.figure {
+  --ink: #302f29;
+  --muted: #625f54;
+  --surface: #f5f2e9;
+  --track: #e2ded1;
+  --comparison: #737f77;
+  --focus: #9f412b;
+  margin: 2.3rem 0;
+  padding: clamp(18px, 3.8vw, 32px);
+  background: var(--surface);
+  border-block: 1px solid var(--track);
+  color: var(--ink);
+  font:
+    450 0.94rem/1.45 system-ui,
+    sans-serif;
+  text-align: left;
+  font-variant-numeric: lining-nums tabular-nums;
+}
+:global(html.dark) .figure {
+  --ink: #f2ece1;
+  --muted: #c3bdae;
+  --surface: #34322c;
+  --track: #514e44;
+  --comparison: #a0b0a3;
+  --focus: #ffa68b;
+}
+.figure .caption {
+  margin: 0 0 1.5rem;
+  color: var(--ink);
+}
+.title,
+.subtitle {
+  display: block;
+}
+.title {
+  font:
+    500 clamp(1.35rem, 3vw, 1.85rem)/1.15 var(--font-spectral),
+    Georgia,
+    serif;
+  letter-spacing: -0.025em;
+  text-wrap: balance;
+}
+.subtitle,
+.note {
+  font:
+    400 0.82rem/1.5 system-ui,
+    sans-serif;
+  color: var(--muted);
+}
+.subtitle {
+  margin-top: 0.45rem;
+}
+.row + .row {
+  margin-top: 1rem;
+}
+.barLabel {
+  display: flex;
+  justify-content: space-between;
+  align-items: baseline;
+  gap: 0.65rem;
+}
+.barLabel small {
+  display: block;
+  color: var(--muted);
+  font-size: 0.78rem;
+}
+.value {
+  font:
+    500 1.55rem/1.1 var(--font-spectral),
+    Georgia,
+    serif;
+  letter-spacing: -0.035em;
+}
+.row[data-highlight='true'] .value {
+  color: var(--focus);
+}
+.track {
+  background: var(--track);
+}
+.track {
+  height: 8px;
+  margin-top: 0.45rem;
+}
+.track span {
+  display: block;
+  height: 100%;
+  background: var(--comparison);
+}
+.row[data-highlight='true'] .track span {
+  background: var(--focus);
+}
+.note {
+  border-top: 1px solid var(--track);
+  padding-top: 0.8rem;
+  margin-top: 1.25rem;
+}
+.winPlot {
+  position: relative;
+  display: flex;
+  align-items: flex-end;
+  justify-content: space-evenly;
+  height: 12rem;
+  margin: 2rem 0 2.6rem 2rem;
+  border-bottom: 1px solid var(--comparison);
+}
+.column {
+  position: relative;
+  width: 24%;
+  max-width: 6rem;
+  text-align: center;
+  background: var(--comparison);
+}
+.column:last-child {
+  background: var(--focus);
+}
+.column b,
+.column span {
+  position: absolute;
+  left: 50%;
+  transform: translateX(-50%);
+}
+.column b {
+  bottom: calc(100% + 3px);
+  background: var(--surface);
+}
+.column span {
+  top: calc(100% + 5px);
+  font-size: 0.84rem;
+}
+.annual {
+  container-type: inline-size;
+  padding: 8px 1.25rem 1.8rem 2rem;
+}
+.canvas {
+  height: clamp(138px, 22vw, 192px);
+  position: relative;
+}
+.guide {
+  position: absolute;
+  width: 100%;
+  border-top: 1px solid var(--track);
+}
+.guide span,
+.year > span {
+  position: absolute;
+  color: var(--muted);
+  font-size: 0.73rem;
+}
+.guide span {
+  right: calc(100% + 10px);
+  transform: translateY(-50%);
+}
+.lines {
+  width: 100%;
+  height: 100%;
+  position: absolute;
+  inset: 0;
+  overflow: visible;
+}
+.lines polygon {
+  fill: var(--focus);
+  opacity: 0.07;
+}
+.lines polyline {
+  fill: none;
+  stroke: var(--focus);
+  stroke-width: 2.5px;
+  vector-effect: non-scaling-stroke;
+}
+.year {
+  position: absolute;
+  top: 0;
+  bottom: 0;
+}
+.year > span {
+  top: calc(100% + 8px);
+  transform: translateX(-50%);
+}
+.point {
+  position: absolute;
+  transform: translate(-50%, -50%);
+  width: 9px;
+  height: 9px;
+  border-radius: 50%;
+  background: var(--focus);
+  border: 2px solid var(--focus);
+}
+.point b {
+  position: absolute;
+  bottom: 7px;
+  left: 50%;
+  transform: translateX(-50%);
+  color: var(--focus);
+  font-size: 0.85rem;
+  line-height: 1.1;
+  background: var(--surface);
+}
+
+/* Give adjacent years separate baselines when full year labels no longer fit. */
+@container (max-width: 13rem) {
+  .canvas {
+    margin-bottom: 1.35rem;
+  }
+  .year:nth-last-child(odd) > span {
+    top: calc(100% + 8px + 1.35rem);
+  }
+}
+
+.zoomLabel {
+  font-size: 0.84rem;
+  font-weight: 600;
+}
+.rankedPlot {
+  container-type: inline-size;
+  position: relative;
+  height: 158px;
+  margin: 1.3rem 0 0 2.8rem;
+}
+.rankedBars {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+}
+.ganeMarker {
+  position: absolute;
+  height: 3rem;
+  border-left: 1px solid var(--focus);
+  color: var(--focus);
+  z-index: 1;
+}
+.ganeMarker span {
+  display: block;
+  padding: 0.15rem 0.4rem;
+  background: var(--surface);
+  border-top: 1px solid var(--focus);
+  font-size: 0.83rem;
+  white-space: nowrap;
+}
+.fullField {
+  margin-top: 1.3rem;
+  border-top: 1px solid var(--track);
+  padding-top: 0.8rem;
+}
+.overview {
+  height: 32px;
+  position: relative;
+  border-bottom: 1px solid var(--comparison);
+  margin-top: 0.5rem;
+}
+@container (max-width: 11rem) {
+  .ganeMarker b {
+    display: block;
+  }
+}

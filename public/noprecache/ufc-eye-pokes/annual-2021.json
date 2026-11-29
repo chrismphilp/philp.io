@@ -1,0 +1,2319 @@
+{
+  "year": 2021,
+  "scope": "Completed UFC main-card bouts, 1 January through 31 December 2021.",
+  "method": "For 1 January–14 November, matched the final main cards to the UFC live event feed, screened Sherdog and MMARising round reports for every bout, and checked supplementary reports. Count distinct reported actions once. A zero means no supported report was found. Uncorroborated claims, materially disputed mechanisms and near misses are excluded. For 15 November–31 December, carried forward the original handover records. This is a reporting minimum, without a complete video review.",
+  "backfill": {
+    "events": 39,
+    "main_card_bouts": 209,
+    "affected_bouts": 21,
+    "minimum_contacts": 26
+  },
+  "original_window_2021": {
+    "events": 4,
+    "main_card_bouts": 22,
+    "affected_bouts": 3,
+    "minimum_contacts": 4
+  },
+  "total": {
+    "events": 43,
+    "main_card_bouts": 231,
+    "affected_bouts": 24,
+    "minimum_contacts": 30
+  },
+  "events": [
+    {
+      "date": "2021-01-16",
+      "event": "UFC Fight Night: Holloway vs. Kattar",
+      "card_source": "https://d29dxerjsp82wz.cloudfront.net/api/v3/event/live/1014.json",
+      "round_reports": [
+        "https://www.sherdog.com/news/news/UFC-on-ABC-1-Holloway-vs-Kattar-PlaybyPlay-Results-Round-Scoring-177162",
+        "https://www.mmarising.com/articles/2021/01/16/ufc-on-abc-1-holloway-vs-kattar-live-play-by-play-results/"
+      ],
+      "bouts": [
+        {
+          "fighters": [
+            "Max Holloway",
+            "Calvin Kattar"
+          ],
+          "minimum_contacts": 0,
+          "review_note": "The reporter offers two interpretations of Holloway's reaction.",
+          "evidence": [
+            "https://www.sherdog.com/news/news/UFC-on-ABC-1-Holloway-vs-Kattar-PlaybyPlay-Results-Round-Scoring-177162"
+          ]
+        },
+        {
+          "fighters": [
+            "Carlos Condit",
+            "Matt Brown"
+          ],
+          "minimum_contacts": 0
+        },
+        {
+          "fighters": [
+            "Santiago Ponzinibbio",
+            "Li Jingliang"
+          ],
+          "minimum_contacts": 0
+        },
+        {
+          "fighters": [
+            "Joaquin Buckley",
+            "Alessio Di Chirico"
+          ],
+          "minimum_contacts": 0
+        },
+        {
+          "fighters": [
+            "Punahele Soriano",
+            "Duško Todorović"
+          ],
+          "minimum_contacts": 0
+        }
+      ],
+      "additional_report": "https://411mania.com/mma/411s-ufc-on-abc-1-report-holloway-wins-1-16-21/"
+    },
+    {
+      "date": "2021-01-20",
+      "event": "UFC Fight Night: Chiesa vs. Magny",
+      "card_source": "https://d29dxerjsp82wz.cloudfront.net/api/v3/event/live/1017.json",
+      "round_reports": [
+        "https://www.sherdog.com/news/news/UFC-on-ESPN-20-Chiesa-vs-Magny-PlaybyPlay-Results-Round-Scoring-177229",
+        "https://www.mmarising.com/articles/2021/01/20/ufc-on-espn-20-chiesa-vs-magny-live-play-by-play-results/"
+      ],
+      "bouts": [
+        {
+          "fighters": [
+            "Michael Chiesa",
+            "Neil Magny"
+          ],
+          "minimum_contacts": 0
+        },
+        {
+          "fighters": [
+            "Warlley Alves",
+            "Mounir Lazzez"
+          ],
+          "minimum_contacts": 0
+        },
+        {
+          "fighters": [
+            "Ike Villanueva",
+            "Vinicius Moreira"
+          ],
+          "minimum_contacts": 0
+        },
+        {
+          "fighters": [
+            "Roxanne Modafferi",
+            "Viviane Araújo"
+          ],
+          "minimum_contacts": 0
+        },
+        {
+          "fighters": [
+            "Matt Schnell",
+            "Tyson Nam"
+          ],
+          "minimum_contacts": 0
+        },
+        {
+          "fighters": [
+            "Lerone Murphy",
+            "Douglas Silva de Andrade"
+          ],
+          "minimum_contacts": 0
+        }
+      ],
+      "additional_report": "https://411mania.com/mma/411s-ufc-on-espn-20-report-chiesa-wins-1-20-21/"
+    },
+    {
+      "date": "2021-01-23",
+      "event": "UFC 257: Poirier vs. McGregor 2",
+      "card_source": "https://d29dxerjsp82wz.cloudfront.net/api/v3/event/live/1016.json",
+      "round_reports": [
+        "https://www.sherdog.com/news/news/UFC-257-Poirier-vs-McGregor-2-PlaybyPlay-Results-Round-Scoring-177294",
+        "https://www.mmarising.com/articles/2021/01/23/ufc-257-poirier-vs-mcgregor-2-live-play-by-play-results/"
+      ],
+      "bouts": [
+        {
+          "fighters": [
+            "Dustin Poirier",
+            "Conor McGregor"
+          ],
+          "minimum_contacts": 0
+        },
+        {
+          "fighters": [
+            "Dan Hooker",
+            "Michael Chandler"
+          ],
+          "minimum_contacts": 0
+        },
+        {
+          "fighters": [
+            "Jessica Eye",
+            "Joanne Wood"
+          ],
+          "minimum_contacts": 0
+        },
+        {
+          "fighters": [
+            "Andrew Sanchez",
+            "Makhmud Muradov"
+          ],
+          "minimum_contacts": 0
+        },
+        {
+          "fighters": [
+            "Marina Rodriguez",
+            "Amanda Ribas"
+          ],
+          "minimum_contacts": 0
+        }
+      ],
+      "additional_report": "https://411mania.com/mma/ufc-257-report-poirier-stops-mcgregor-1-23-21/"
+    },
+    {
+      "date": "2021-02-06",
+      "event": "UFC Fight Night: Overeem vs. Volkov",
+      "card_source": "https://d29dxerjsp82wz.cloudfront.net/api/v3/event/live/1018.json",
+      "round_reports": [
+        "https://www.sherdog.com/news/news/UFC-Fight-Night-184-Overeem-vs-Volkov-PlaybyPlay-Results-Round-Scoring-177582",
+        "https://www.mmarising.com/articles/2021/02/06/ufc-fight-night-184-overeem-vs-volkov-live-play-by-play-results/"
+      ],
+      "bouts": [
+        {
+          "fighters": [
+            "Alistair Overeem",
+            "Alexander Volkov"
+          ],
+          "minimum_contacts": 0
+        },
+        {
+          "fighters": [
+            "Cory Sandhagen",
+            "Frankie Edgar"
+          ],
+          "minimum_contacts": 0
+        },
+        {
+          "fighters": [
+            "Michael Johnson",
+            "Clay Guida"
+          ],
+          "minimum_contacts": 0
+        },
+        {
+          "fighters": [
+            "Alexandre Pantoja",
+            "Manel Kape"
+          ],
+          "minimum_contacts": 0,
+          "review_note": "Pantoja's complaint follows two punches. The report leaves the mechanism uncertain.",
+          "evidence": [
+            "https://www.sherdog.com/news/news/UFC-Fight-Night-184-Overeem-vs-Volkov-PlaybyPlay-Results-Round-Scoring-177582"
+          ]
+        },
+        {
+          "fighters": [
+            "Diego Ferreira",
+            "Beneil Dariush"
+          ],
+          "minimum_contacts": 0
+        },
+        {
+          "fighters": [
+            "Mike Rodriguez",
+            "Danilo Marques"
+          ],
+          "minimum_contacts": 0
+        }
+      ],
+      "additional_report": "https://411mania.com/mma/ufc-on-espn-42-report-volkov-wins-2-06-21/"
+    },
+    {
+      "date": "2021-02-13",
+      "event": "UFC 258: Usman vs. Burns",
+      "card_source": "https://d29dxerjsp82wz.cloudfront.net/api/v3/event/live/1015.json",
+      "round_reports": [
+        "https://www.sherdog.com/news/news/UFC-258-Usman-vs-Burns-PlaybyPlay-Results-Round-Scoring-177694",
+        "https://www.mmarising.com/articles/2021/02/13/ufc-258-usman-vs-burns-live-play-by-play-results/"
+      ],
+      "bouts": [
+        {
+          "fighters": [
+            "Kamaru Usman",
+            "Gilbert Burns"
+          ],
+          "minimum_contacts": 0
+        },
+        {
+          "fighters": [
+            "Maycee Barber",
+            "Alexa Grasso"
+          ],
+          "minimum_contacts": 0
+        },
+        {
+          "fighters": [
+            "Kelvin Gastelum",
+            "Ian Heinisch"
+          ],
+          "minimum_contacts": 0
+        },
+        {
+          "fighters": [
+            "Ricky Simon",
+            "Brian Kelleher"
+          ],
+          "minimum_contacts": 0
+        },
+        {
+          "fighters": [
+            "Maki Pitolo",
+            "Julian Marquez"
+          ],
+          "minimum_contacts": 0
+        }
+      ],
+      "additional_report": "https://411mania.com/mma/ufc-258-report-usman-wins-2-13-21/"
+    },
+    {
+      "date": "2021-02-20",
+      "event": "UFC Fight Night: Blaydes vs. Lewis",
+      "card_source": "https://d29dxerjsp82wz.cloudfront.net/api/v3/event/live/1019.json",
+      "round_reports": [
+        "https://www.sherdog.com/news/news/UFC-Fight-Night-185-Blaydes-vs-Lewis-PlaybyPlay-Results-Round-Scoring-177794",
+        "https://www.mmarising.com/articles/2021/02/20/ufc-fight-night-185-blaydes-vs-lewis-live-play-by-play-results/"
+      ],
+      "bouts": [
+        {
+          "fighters": [
+            "Curtis Blaydes",
+            "Derrick Lewis"
+          ],
+          "minimum_contacts": 1,
+          "review_note": "Blaydes poked Lewis before the first-round horn. The separate slap was ruled legal.",
+          "evidence": [
+            "https://www.mmarising.com/articles/2021/02/20/ufc-fight-night-185-blaydes-vs-lewis-live-play-by-play-results/",
+            "https://411mania.com/mma/ufc-fight-night-43-report-lewis-wins/",
+            "https://www.sherdog.com/news/news/UFC-Fight-Night-185-Blaydes-vs-Lewis-PlaybyPlay-Results-Round-Scoring-177794"
+          ]
+        },
+        {
+          "fighters": [
+            "Ketlen Vieira",
+            "Yana Santos"
+          ],
+          "minimum_contacts": 0
+        },
+        {
+          "fighters": [
+            "Charles Rosa",
+            "Darrick Minner"
+          ],
+          "minimum_contacts": 0
+        },
+        {
+          "fighters": [
+            "Aleksei Oleinik",
+            "Chris Daukaus"
+          ],
+          "minimum_contacts": 0
+        },
+        {
+          "fighters": [
+            "Phil Hawes",
+            "Nassourdine Imavov"
+          ],
+          "minimum_contacts": 0
+        },
+        {
+          "fighters": [
+            "Andrei Arlovski",
+            "Tom Aspinall"
+          ],
+          "minimum_contacts": 0
+        }
+      ],
+      "additional_report": "https://411mania.com/mma/ufc-fight-night-43-report-lewis-wins/"
+    },
+    {
+      "date": "2021-02-27",
+      "event": "UFC Fight Night: Rozenstruik vs. Gane",
+      "card_source": "https://d29dxerjsp82wz.cloudfront.net/api/v3/event/live/1020.json",
+      "round_reports": [
+        "https://www.sherdog.com/news/news/UFC-Fight-Night-186-Rozenstruik-vs-Gane-PlaybyPlay-Results-Round-Scoring-177912",
+        "https://www.mmarising.com/articles/2021/02/27/ufc-fight-night-186-rozenstruik-vs-gane-play-by-play-results/"
+      ],
+      "bouts": [
+        {
+          "fighters": [
+            "Jairzinho Rozenstruik",
+            "Ciryl Gane"
+          ],
+          "minimum_contacts": 1,
+          "review_note": "One lower-certainty affirmative report of Gane poking Rozenstruik. The other complaint and the extended-finger warning add no actions.",
+          "evidence": [
+            "https://www.lowkickmma.com/ciryl-gane-dominates-gun-shy-jairzinho-rozenstruik-ufc-vegas-20-results/",
+            "https://www.sherdog.com/news/news/UFC-Fight-Night-186-Rozenstruik-vs-Gane-PlaybyPlay-Results-Round-Scoring-177912"
+          ]
+        },
+        {
+          "fighters": [
+            "Nikita Krylov",
+            "Magomed Ankalaev"
+          ],
+          "minimum_contacts": 0
+        },
+        {
+          "fighters": [
+            "Montana De La Rosa",
+            "Mayra Bueno Silva"
+          ],
+          "minimum_contacts": 0
+        },
+        {
+          "fighters": [
+            "Pedro Munhoz",
+            "Jimmie Rivera"
+          ],
+          "minimum_contacts": 0
+        },
+        {
+          "fighters": [
+            "Alex Caceres",
+            "Kevin Croom"
+          ],
+          "minimum_contacts": 0
+        }
+      ],
+      "additional_report": "https://411mania.com/mma/ufc-on-espn-44-report-gane-wins-2-27-21/"
+    },
+    {
+      "date": "2021-03-06",
+      "event": "UFC 259: Blachowicz vs. Adesanya",
+      "card_source": "https://d29dxerjsp82wz.cloudfront.net/api/v3/event/live/1021.json",
+      "round_reports": [
+        "https://www.sherdog.com/news/news/UFC-259-Blachowicz-vs-Adesanya-PlaybyPlay-Results-Round-Scoring-178042",
+        "https://www.mmarising.com/articles/2021/03/06/ufc-259-blachowicz-vs-adesanya-live-play-by-play-results/"
+      ],
+      "bouts": [
+        {
+          "fighters": [
+            "Jan Błachowicz",
+            "Israel Adesanya"
+          ],
+          "minimum_contacts": 1,
+          "review_note": "Adesanya's extended fingers caught Blachowicz.",
+          "evidence": [
+            "https://www.sherdog.com/news/news/UFC-259-Blachowicz-vs-Adesanya-PlaybyPlay-Results-Round-Scoring-178042",
+            "https://www.mmarising.com/articles/2021/03/06/ufc-259-blachowicz-vs-adesanya-live-play-by-play-results/"
+          ]
+        },
+        {
+          "fighters": [
+            "Amanda Nunes",
+            "Megan Anderson"
+          ],
+          "minimum_contacts": 0
+        },
+        {
+          "fighters": [
+            "Petr Yan",
+            "Aljamain Sterling"
+          ],
+          "minimum_contacts": 0
+        },
+        {
+          "fighters": [
+            "Islam Makhachev",
+            "Drew Dober"
+          ],
+          "minimum_contacts": 1,
+          "review_note": "The round report describes Makhachev poking Dober on the ground.",
+          "evidence": [
+            "https://www.sherdog.com/news/news/UFC-259-Blachowicz-vs-Adesanya-PlaybyPlay-Results-Round-Scoring-178042"
+          ]
+        },
+        {
+          "fighters": [
+            "Thiago Santos",
+            "Aleksandar Rakić"
+          ],
+          "minimum_contacts": 0
+        }
+      ],
+      "additional_report": "https://411mania.com/mma/ufc-259-report-blachowicz-beats-adesanya-3-06-21/"
+    },
+    {
+      "date": "2021-03-13",
+      "event": "UFC Fight Night: Edwards vs. Muhammad",
+      "card_source": "https://d29dxerjsp82wz.cloudfront.net/api/v3/event/live/1023.json",
+      "round_reports": [
+        "https://www.sherdog.com/news/news/UFC-Fight-Night-187-Edwards-vs-Muhammad-PlaybyPlay-Results-Round-Scoring-178141",
+        "https://www.mmarising.com/articles/2021/03/13/ufc-fight-night-187-edwards-vs-muhammad-play-by-play-results/"
+      ],
+      "bouts": [
+        {
+          "fighters": [
+            "Leon Edwards",
+            "Belal Muhammad"
+          ],
+          "minimum_contacts": 2,
+          "review_note": "Edwards poked Muhammad in the first round and again in the second, ending the fight.",
+          "evidence": [
+            "https://www.mmarising.com/articles/2021/03/13/ufc-fight-night-187-edwards-vs-muhammad-play-by-play-results/",
+            "https://411mania.com/mma/ufc-fight-night-report-edwards-and-muhammed-goes-to-a-no-contest-3-13-21/",
+            "https://www.sherdog.com/news/news/UFC-Fight-Night-187-Edwards-vs-Muhammad-PlaybyPlay-Results-Round-Scoring-178141"
+          ]
+        },
+        {
+          "fighters": [
+            "Misha Cirkunov",
+            "Ryan Spann"
+          ],
+          "minimum_contacts": 0
+        },
+        {
+          "fighters": [
+            "Dan Ige",
+            "Gavin Tucker"
+          ],
+          "minimum_contacts": 0
+        },
+        {
+          "fighters": [
+            "Jonathan Martinez",
+            "Davey Grant"
+          ],
+          "minimum_contacts": 0
+        },
+        {
+          "fighters": [
+            "Manel Kape",
+            "Matheus Nicolau"
+          ],
+          "minimum_contacts": 0
+        },
+        {
+          "fighters": [
+            "Eryk Anders",
+            "Darren Stewart"
+          ],
+          "minimum_contacts": 0
+        }
+      ],
+      "additional_report": "https://411mania.com/mma/ufc-fight-night-report-edwards-and-muhammed-goes-to-a-no-contest-3-13-21/"
+    },
+    {
+      "date": "2021-03-20",
+      "event": "UFC Fight Night: Brunson vs. Holland",
+      "card_source": "https://d29dxerjsp82wz.cloudfront.net/api/v3/event/live/1024.json",
+      "round_reports": [
+        "https://www.sherdog.com/news/news/UFC-on-ESPN-21-Brunson-vs-Holland-PlaybyPlay-Results-Round-Scoring-178287",
+        "https://www.mmarising.com/articles/2021/03/20/ufc-on-espn-21-brunson-vs-holland-live-play-by-play-results/"
+      ],
+      "bouts": [
+        {
+          "fighters": [
+            "Derek Brunson",
+            "Kevin Holland"
+          ],
+          "minimum_contacts": 0
+        },
+        {
+          "fighters": [
+            "Song Kenan",
+            "Max Griffin"
+          ],
+          "minimum_contacts": 0
+        },
+        {
+          "fighters": [
+            "Cheyanne Vlismas",
+            "Montserrat Conejo Ruiz"
+          ],
+          "minimum_contacts": 0
+        },
+        {
+          "fighters": [
+            "Adrian Yanez",
+            "Gustavo Lopez"
+          ],
+          "minimum_contacts": 0
+        },
+        {
+          "fighters": [
+            "Tai Tuivasa",
+            "Harry Hunsucker"
+          ],
+          "minimum_contacts": 0
+        }
+      ],
+      "additional_report": "https://411mania.com/mma/ufc-fight-night-report-brunson-win-3-20-21/"
+    },
+    {
+      "date": "2021-03-27",
+      "event": "UFC 260: Miocic vs. Ngannou 2",
+      "card_source": "https://d29dxerjsp82wz.cloudfront.net/api/v3/event/live/1022.json",
+      "round_reports": [
+        "https://www.sherdog.com/news/news/UFC-260-Miocic-vs-Ngannou-2-PlaybyPlay-Results-Round-Scoring-178439",
+        "https://www.mmarising.com/articles/2021/03/27/ufc-260-miocic-vs-ngannou-2-live-play-by-play-results/"
+      ],
+      "bouts": [
+        {
+          "fighters": [
+            "Stipe Miocic",
+            "Francis Ngannou"
+          ],
+          "minimum_contacts": 0
+        },
+        {
+          "fighters": [
+            "Tyron Woodley",
+            "Vicente Luque"
+          ],
+          "minimum_contacts": 0
+        },
+        {
+          "fighters": [
+            "Sean O'Malley",
+            "Thomas Almeida"
+          ],
+          "minimum_contacts": 0
+        },
+        {
+          "fighters": [
+            "Gillian Robertson",
+            "Miranda Maverick"
+          ],
+          "minimum_contacts": 0
+        },
+        {
+          "fighters": [
+            "Jamie Mullarkey",
+            "Khama Worthy"
+          ],
+          "minimum_contacts": 0
+        }
+      ],
+      "additional_report": "https://411mania.com/mma/ufc-260-report-ngannou-becomes-champion-3-27-21/"
+    },
+    {
+      "date": "2021-04-10",
+      "event": "UFC Fight Night: Vettori vs. Holland",
+      "card_source": "https://d29dxerjsp82wz.cloudfront.net/api/v3/event/live/1027.json",
+      "round_reports": [
+        "https://www.sherdog.com/news/news/UFC-on-ABC-2-Vettori-vs-Holland-PlaybyPlay-Results-Round-Scoring-178684",
+        "https://www.mmarising.com/articles/2021/04/10/ufc-on-abc-2-vettori-vs-holland-live-play-by-play-results/"
+      ],
+      "bouts": [
+        {
+          "fighters": [
+            "Marvin Vettori",
+            "Kevin Holland"
+          ],
+          "minimum_contacts": 0
+        },
+        {
+          "fighters": [
+            "Arnold Allen",
+            "Sodiq Yusuff"
+          ],
+          "minimum_contacts": 0
+        },
+        {
+          "fighters": [
+            "Sam Alvey",
+            "Julian Marquez"
+          ],
+          "minimum_contacts": 0
+        },
+        {
+          "fighters": [
+            "Nina Nunes",
+            "Mackenzie Dern"
+          ],
+          "minimum_contacts": 0
+        },
+        {
+          "fighters": [
+            "Mike Perry",
+            "Daniel Rodriguez"
+          ],
+          "minimum_contacts": 0
+        }
+      ],
+      "additional_report": "https://411mania.com/mma/411s-ufc-on-abc-2-report-vettori-wins-4-10-21/"
+    },
+    {
+      "date": "2021-04-17",
+      "event": "UFC Fight Night: Whittaker vs. Gastelum",
+      "card_source": "https://d29dxerjsp82wz.cloudfront.net/api/v3/event/live/1025.json",
+      "round_reports": [
+        "https://www.sherdog.com/news/news/UFC-on-ESPN-22-Whittaker-vs-Gastelum-PlaybyPlay-Results-Round-Scoring-178782",
+        "https://www.mmarising.com/articles/2021/04/17/ufc-on-espn-22-whittaker-vs-gastelum-live-play-by-play-results/"
+      ],
+      "bouts": [
+        {
+          "fighters": [
+            "Robert Whittaker",
+            "Kelvin Gastelum"
+          ],
+          "minimum_contacts": 0
+        },
+        {
+          "fighters": [
+            "Andrei Arlovski",
+            "Chase Sherman"
+          ],
+          "minimum_contacts": 0,
+          "review_note": "The reporter describes a possible poke to Arlovski.",
+          "evidence": [
+            "https://www.sherdog.com/news/news/UFC-on-ESPN-22-Whittaker-vs-Gastelum-PlaybyPlay-Results-Round-Scoring-178782"
+          ]
+        },
+        {
+          "fighters": [
+            "Abdul Razak Alhassan",
+            "Jacob Malkoun"
+          ],
+          "minimum_contacts": 0
+        },
+        {
+          "fighters": [
+            "Tracy Cortez",
+            "Justine Kish"
+          ],
+          "minimum_contacts": 0
+        },
+        {
+          "fighters": [
+            "Luis Pena",
+            "Alexander Munoz"
+          ],
+          "minimum_contacts": 0
+        }
+      ],
+      "additional_report": "https://411mania.com/mma/ufc-fight-night-report-whittaker-wins-4-17-21/"
+    },
+    {
+      "date": "2021-04-24",
+      "event": "UFC 261: Usman vs. Masvidal 2",
+      "card_source": "https://d29dxerjsp82wz.cloudfront.net/api/v3/event/live/1026.json",
+      "round_reports": [
+        "https://www.sherdog.com/news/news/UFC-261-Usman-vs-Masvidal-2-PlaybyPlay-Results-Round-Scoring-178923",
+        "https://www.mmarising.com/articles/2021/04/24/ufc-261-usman-vs-masvidal-2-live-play-by-play-results/"
+      ],
+      "bouts": [
+        {
+          "fighters": [
+            "Kamaru Usman",
+            "Jorge Masvidal"
+          ],
+          "minimum_contacts": 0
+        },
+        {
+          "fighters": [
+            "Zhang Weili",
+            "Rose Namajunas"
+          ],
+          "minimum_contacts": 0
+        },
+        {
+          "fighters": [
+            "Valentina Shevchenko",
+            "Jéssica Andrade"
+          ],
+          "minimum_contacts": 0
+        },
+        {
+          "fighters": [
+            "Uriah Hall",
+            "Chris Weidman"
+          ],
+          "minimum_contacts": 0
+        },
+        {
+          "fighters": [
+            "Anthony Smith",
+            "Jimmy Crute"
+          ],
+          "minimum_contacts": 0
+        }
+      ],
+      "additional_report": "https://411mania.com/mma/ufc-261-report-usman-kos-masvidal-4-24-21/"
+    },
+    {
+      "date": "2021-05-01",
+      "event": "UFC Fight Night: Reyes vs. Prochazka",
+      "card_source": "https://d29dxerjsp82wz.cloudfront.net/api/v3/event/live/1031.json",
+      "round_reports": [
+        "https://www.sherdog.com/news/news/UFC-on-ESPN-23-Reyes-vs-Prochazka-PlaybyPlay-Results-Round-Scoring-179101",
+        "https://www.mmarising.com/articles/2021/05/01/ufc-on-espn-23-reyes-vs-prochazka-live-play-by-play-results/"
+      ],
+      "bouts": [
+        {
+          "fighters": [
+            "Dominick Reyes",
+            "Jiří Procházka"
+          ],
+          "minimum_contacts": 0
+        },
+        {
+          "fighters": [
+            "Giga Chikadze",
+            "Cub Swanson"
+          ],
+          "minimum_contacts": 0
+        },
+        {
+          "fighters": [
+            "Ion Cutelaba",
+            "Dustin Jacoby"
+          ],
+          "minimum_contacts": 0
+        },
+        {
+          "fighters": [
+            "Sean Strickland",
+            "Krzysztof Jotko"
+          ],
+          "minimum_contacts": 0
+        },
+        {
+          "fighters": [
+            "Merab Dvalishvili",
+            "Cody Stamann"
+          ],
+          "minimum_contacts": 0
+        }
+      ]
+    },
+    {
+      "date": "2021-05-08",
+      "event": "UFC Fight Night: Rodriguez vs. Waterson",
+      "card_source": "https://d29dxerjsp82wz.cloudfront.net/api/v3/event/live/1028.json",
+      "round_reports": [
+        "https://www.sherdog.com/news/news/UFC-on-ESPN-24-Rodriguez-vs-Waterson-PlaybyPlay-Results-Round-Scoring-179235",
+        "https://www.mmarising.com/articles/2021/05/08/ufc-on-espn-24-rodriguez-vs-waterson-play-by-play-results/"
+      ],
+      "bouts": [
+        {
+          "fighters": [
+            "Marina Rodriguez",
+            "Michelle Waterson-Gomez"
+          ],
+          "minimum_contacts": 0
+        },
+        {
+          "fighters": [
+            "Donald Cerrone",
+            "Alex Morono"
+          ],
+          "minimum_contacts": 0
+        },
+        {
+          "fighters": [
+            "Neil Magny",
+            "Geoff Neal"
+          ],
+          "minimum_contacts": 0
+        },
+        {
+          "fighters": [
+            "Maurice Greene",
+            "Marcos Rogerio de Lima"
+          ],
+          "minimum_contacts": 1,
+          "review_note": "The referee addressed Greene's eye raking between rounds. The reports do not establish a separate second incident.",
+          "evidence": [
+            "https://www.postwrestling.com/2021/05/08/ufc-fight-night-report-marina-rodriguez-defeats-michelle-waterson-by-decision/",
+            "https://www.sherdog.com/news/news/UFC-on-ESPN-24-Rodriguez-vs-Waterson-PlaybyPlay-Results-Round-Scoring-179235"
+          ]
+        },
+        {
+          "fighters": [
+            "Diego Ferreira",
+            "Gregor Gillespie"
+          ],
+          "minimum_contacts": 0
+        },
+        {
+          "fighters": [
+            "Phil Hawes",
+            "Kyle Daukaus"
+          ],
+          "minimum_contacts": 0,
+          "review_note": "Both descriptions of Hawes contacting Daukaus are qualified.",
+          "evidence": [
+            "https://www.sherdog.com/news/news/UFC-on-ESPN-24-Rodriguez-vs-Waterson-PlaybyPlay-Results-Round-Scoring-179235"
+          ]
+        }
+      ],
+      "additional_report": "https://411mania.com/mma/ufc-on-espn-24-report-rodriguez-wins-5-08-21/"
+    },
+    {
+      "date": "2021-05-15",
+      "event": "UFC 262: Oliveira vs. Chandler",
+      "card_source": "https://d29dxerjsp82wz.cloudfront.net/api/v3/event/live/1029.json",
+      "round_reports": [
+        "https://www.sherdog.com/news/news/UFC-262-Oliveira-vs-Chandler-PlaybyPlay-Results-Round-Scoring-179369",
+        "https://www.mmarising.com/articles/2021/05/15/ufc-262-oliveira-vs-chandler-live-play-by-play-results/"
+      ],
+      "bouts": [
+        {
+          "fighters": [
+            "Charles Oliveira",
+            "Michael Chandler"
+          ],
+          "minimum_contacts": 1,
+          "review_note": "Oliveira's coach published a photograph of Chandler's finger in his eye.",
+          "evidence": [
+            "https://superfight.net/news/148527/strong-image-bronx-coach-shows-finger-in-eye-applied-by-chandler-at-ufc-262/"
+          ]
+        },
+        {
+          "fighters": [
+            "Tony Ferguson",
+            "Beneil Dariush"
+          ],
+          "minimum_contacts": 0
+        },
+        {
+          "fighters": [
+            "Matt Schnell",
+            "Rogerio Bontorin"
+          ],
+          "minimum_contacts": 0
+        },
+        {
+          "fighters": [
+            "Katlyn Cerminara",
+            "Viviane Araújo"
+          ],
+          "minimum_contacts": 0
+        },
+        {
+          "fighters": [
+            "Shane Burgos",
+            "Edson Barboza"
+          ],
+          "minimum_contacts": 0
+        }
+      ],
+      "additional_report": "https://411mania.com/mma/ufc-262-report-oliveira-wins-5-15-21/"
+    },
+    {
+      "date": "2021-05-22",
+      "event": "UFC Fight Night: Font vs. Garbrandt",
+      "card_source": "https://d29dxerjsp82wz.cloudfront.net/api/v3/event/live/1030.json",
+      "round_reports": [
+        "https://www.sherdog.com/news/news/UFC-Fight-Night-188-Font-vs-Garbrandt-PlaybyPlay-Results-Round-Scoring-179502",
+        "https://www.mmarising.com/articles/2021/05/22/ufc-fight-night-188-font-vs-garbrandt-live-play-by-play-results/"
+      ],
+      "bouts": [
+        {
+          "fighters": [
+            "Rob Font",
+            "Cody Garbrandt"
+          ],
+          "minimum_contacts": 0
+        },
+        {
+          "fighters": [
+            "Yan Xiaonan",
+            "Carla Esparza"
+          ],
+          "minimum_contacts": 0
+        },
+        {
+          "fighters": [
+            "Justin Tafa",
+            "Jared Vanderaa"
+          ],
+          "minimum_contacts": 0
+        },
+        {
+          "fighters": [
+            "Felicia Spencer",
+            "Norma Dumont"
+          ],
+          "minimum_contacts": 0
+        },
+        {
+          "fighters": [
+            "Ricardo Ramos",
+            "Bill Algeo"
+          ],
+          "minimum_contacts": 0
+        },
+        {
+          "fighters": [
+            "Jack Hermansson",
+            "Edmen Shahbazyan"
+          ],
+          "minimum_contacts": 0
+        }
+      ],
+      "additional_report": "https://411mania.com/mma/411s-ufc-on-espn-46-report-5-22-21-rob-font-wins/"
+    },
+    {
+      "date": "2021-06-05",
+      "event": "UFC Fight Night: Rozenstruik vs. Sakai",
+      "card_source": "https://d29dxerjsp82wz.cloudfront.net/api/v3/event/live/1036.json",
+      "round_reports": [
+        "https://www.sherdog.com/news/news/UFC-Fight-Night-189-Rozenstruik-vs-Sakai-PlaybyPlay-Results-Round-Scoring-179752",
+        "https://www.mmarising.com/articles/2021/06/05/ufc-fight-night-189-rozenstruik-vs-sakai-live-play-by-play-results/"
+      ],
+      "bouts": [
+        {
+          "fighters": [
+            "Jairzinho Rozenstruik",
+            "Augusto Sakai"
+          ],
+          "minimum_contacts": 0
+        },
+        {
+          "fighters": [
+            "Walt Harris",
+            "Marcin Tybura"
+          ],
+          "minimum_contacts": 0
+        },
+        {
+          "fighters": [
+            "Roman Dolidze",
+            "Laureano Staropoli"
+          ],
+          "minimum_contacts": 0
+        },
+        {
+          "fighters": [
+            "Santiago Ponzinibbio",
+            "Miguel Baeza"
+          ],
+          "minimum_contacts": 0
+        },
+        {
+          "fighters": [
+            "Duško Todorović",
+            "Gregory Rodrigues"
+          ],
+          "minimum_contacts": 0
+        },
+        {
+          "fighters": [
+            "Montana De La Rosa",
+            "Ariane Lipski"
+          ],
+          "minimum_contacts": 0
+        }
+      ],
+      "additional_report": "https://411mania.com/mma/ufc-on-espn-47-report-rozenstruik-wins-6-05-21/"
+    },
+    {
+      "date": "2021-06-12",
+      "event": "UFC 263: Adesanya vs. Vettori 2",
+      "card_source": "https://d29dxerjsp82wz.cloudfront.net/api/v3/event/live/1034.json",
+      "round_reports": [
+        "https://www.sherdog.com/news/news/UFC-263-Adesanya-vs-Vettori-2-PlaybyPlay-Results-Round-Scoring-179897",
+        "https://www.mmarising.com/articles/2021/06/12/ufc-263-adesanya-vs-vettori-2-live-play-by-play-results/"
+      ],
+      "bouts": [
+        {
+          "fighters": [
+            "Israel Adesanya",
+            "Marvin Vettori"
+          ],
+          "minimum_contacts": 1,
+          "review_note": "Adesanya caught Vettori's eye as they stood up.",
+          "evidence": [
+            "https://411mania.com/mma/ufc-263-report-adesanya-wins-6-12-21/",
+            "https://www.mmarising.com/articles/2021/06/12/ufc-263-adesanya-vs-vettori-2-live-play-by-play-results/"
+          ]
+        },
+        {
+          "fighters": [
+            "Deiveson Figueiredo",
+            "Brandon Moreno"
+          ],
+          "minimum_contacts": 0
+        },
+        {
+          "fighters": [
+            "Leon Edwards",
+            "Nate Diaz"
+          ],
+          "minimum_contacts": 0
+        },
+        {
+          "fighters": [
+            "Demian Maia",
+            "Belal Muhammad"
+          ],
+          "minimum_contacts": 0
+        },
+        {
+          "fighters": [
+            "Paul Craig",
+            "Jamahal Hill"
+          ],
+          "minimum_contacts": 0
+        }
+      ],
+      "additional_report": "https://411mania.com/mma/ufc-263-report-adesanya-wins-6-12-21/"
+    },
+    {
+      "date": "2021-06-19",
+      "event": "UFC Fight Night: The Korean Zombie vs. Ige",
+      "card_source": "https://d29dxerjsp82wz.cloudfront.net/api/v3/event/live/1035.json",
+      "round_reports": [
+        "https://www.sherdog.com/news/news/UFC-on-ESPN-25-Jung-vs-Ige-PlaybyPlay-Results-Round-Scoring-180014",
+        "https://www.mmarising.com/articles/2021/06/19/ufc-on-espn-25-korean-zombie-vs-ige-live-play-by-play-results/"
+      ],
+      "bouts": [
+        {
+          "fighters": [
+            "Chan Sung Jung",
+            "Dan Ige"
+          ],
+          "minimum_contacts": 0
+        },
+        {
+          "fighters": [
+            "Aleksei Oleinik",
+            "Serghei Spivac"
+          ],
+          "minimum_contacts": 0
+        },
+        {
+          "fighters": [
+            "Marlon Vera",
+            "Davey Grant"
+          ],
+          "minimum_contacts": 0
+        },
+        {
+          "fighters": [
+            "Julian Erosa",
+            "Seungwoo Choi"
+          ],
+          "minimum_contacts": 0
+        },
+        {
+          "fighters": [
+            "Wellington Turman",
+            "Bruno Silva"
+          ],
+          "minimum_contacts": 0
+        },
+        {
+          "fighters": [
+            "Matt Brown",
+            "Dhiego Lima"
+          ],
+          "minimum_contacts": 0
+        }
+      ],
+      "additional_report": "https://411mania.com/mma/ufc-fight-night-35-report-the-korean-zombie-wins-6-19-21/"
+    },
+    {
+      "date": "2021-06-26",
+      "event": "UFC Fight Night: Gane vs. Volkov",
+      "card_source": "https://d29dxerjsp82wz.cloudfront.net/api/v3/event/live/1032.json",
+      "round_reports": [
+        "https://www.sherdog.com/news/news/UFC-Fight-Night-190-Gane-vs-Volkov-PlaybyPlay-Results-Round-Scoring-180137",
+        "https://www.mmarising.com/articles/2021/06/26/ufc-fight-night-190-gane-vs-volkov-live-play-by-play-results/"
+      ],
+      "bouts": [
+        {
+          "fighters": [
+            "Ciryl Gane",
+            "Alexander Volkov"
+          ],
+          "minimum_contacts": 2,
+          "review_note": "Volkov received separate pokes in rounds two and five.",
+          "evidence": [
+            "https://www.mmarising.com/articles/2021/06/26/ufc-fight-night-190-gane-vs-volkov-live-play-by-play-results/",
+            "https://411mania.com/mma/411s-ufc-on-espn-48-report-gane-wins/",
+            "https://www.sherdog.com/news/news/UFC-Fight-Night-190-Gane-vs-Volkov-PlaybyPlay-Results-Round-Scoring-180137"
+          ]
+        },
+        {
+          "fighters": [
+            "Tanner Boser",
+            "Ovince Saint Preux"
+          ],
+          "minimum_contacts": 0
+        },
+        {
+          "fighters": [
+            "Raoni Barcelos",
+            "Timur Valiev"
+          ],
+          "minimum_contacts": 0
+        },
+        {
+          "fighters": [
+            "Andre Fili",
+            "Daniel Pineda"
+          ],
+          "minimum_contacts": 1,
+          "review_note": "Fili poked Pineda. Repeated checks of the injury relate to the same action.",
+          "evidence": [
+            "https://www.mmarising.com/articles/2021/06/26/ufc-fight-night-190-gane-vs-volkov-live-play-by-play-results/",
+            "https://www.sherdog.com/news/news/UFC-Fight-Night-190-Gane-vs-Volkov-PlaybyPlay-Results-Round-Scoring-180137"
+          ]
+        },
+        {
+          "fighters": [
+            "Tim Means",
+            "Nicolas Dalby"
+          ],
+          "minimum_contacts": 0
+        },
+        {
+          "fighters": [
+            "Renato Moicano",
+            "Jai Herbert"
+          ],
+          "minimum_contacts": 0
+        }
+      ],
+      "additional_report": "https://411mania.com/mma/411s-ufc-on-espn-48-report-gane-wins/"
+    },
+    {
+      "date": "2021-07-10",
+      "event": "UFC 264: Poirier vs. McGregor 3",
+      "card_source": "https://d29dxerjsp82wz.cloudfront.net/api/v3/event/live/1033.json",
+      "round_reports": [
+        "https://www.sherdog.com/news/news/UFC-264-Poirier-vs-McGregor-3-PlaybyPlay-Results-Round-Scoring-180442",
+        "https://www.mmarising.com/articles/2021/07/10/ufc-264-poirier-vs-mcgregor-3-live-play-by-play-results/"
+      ],
+      "bouts": [
+        {
+          "fighters": [
+            "Dustin Poirier",
+            "Conor McGregor"
+          ],
+          "minimum_contacts": 0
+        },
+        {
+          "fighters": [
+            "Gilbert Burns",
+            "Stephen Thompson"
+          ],
+          "minimum_contacts": 0
+        },
+        {
+          "fighters": [
+            "Tai Tuivasa",
+            "Greg Hardy"
+          ],
+          "minimum_contacts": 0
+        },
+        {
+          "fighters": [
+            "Irene Aldana",
+            "Yana Santos"
+          ],
+          "minimum_contacts": 0
+        },
+        {
+          "fighters": [
+            "Sean O'Malley",
+            "Kris Moutinho"
+          ],
+          "minimum_contacts": 0
+        }
+      ],
+      "additional_report": "https://411mania.com/mma/ufc-264-report-poirier-beats-mcgregor-7-10-21/"
+    },
+    {
+      "date": "2021-07-17",
+      "event": "UFC Fight Night: Makhachev vs. Moises",
+      "card_source": "https://d29dxerjsp82wz.cloudfront.net/api/v3/event/live/1040.json",
+      "round_reports": [
+        "https://www.sherdog.com/news/news/UFC-on-ESPN-26-Makhachev-vs-Moises-PlaybyPlay-Results-Round-Scoring-180551",
+        "https://www.mmarising.com/articles/2021/07/17/ufc-on-espn-26-makhachev-vs-moises-live-play-by-play-results/"
+      ],
+      "bouts": [
+        {
+          "fighters": [
+            "Islam Makhachev",
+            "Thiago Moisés"
+          ],
+          "minimum_contacts": 0
+        },
+        {
+          "fighters": [
+            "Marion Reneau",
+            "Miesha Tate"
+          ],
+          "minimum_contacts": 0
+        },
+        {
+          "fighters": [
+            "Jeremy Stephens",
+            "Mateusz Gamrot"
+          ],
+          "minimum_contacts": 0
+        },
+        {
+          "fighters": [
+            "Rodolfo Vieira",
+            "Dustin Stoltzfus"
+          ],
+          "minimum_contacts": 0
+        },
+        {
+          "fighters": [
+            "Gabriel Benitez",
+            "Billy Quarantillo"
+          ],
+          "minimum_contacts": 0
+        }
+      ],
+      "additional_report": "https://411mania.com/mma/ufc-fight-night-report-makhachev-wins-7-17-21/"
+    },
+    {
+      "date": "2021-07-24",
+      "event": "UFC Fight Night: Sandhagen vs. Dillashaw",
+      "card_source": "https://d29dxerjsp82wz.cloudfront.net/api/v3/event/live/1041.json",
+      "round_reports": [
+        "https://www.sherdog.com/news/news/UFC-on-ESPN-27-Sandhagen-vs-Dillashaw-PlaybyPlay-Results-Round-Scoring-180699",
+        "https://www.mmarising.com/articles/2021/07/24/ufc-on-espn-27-sandhagen-vs-dillashaw-live-play-by-play-results/"
+      ],
+      "bouts": [
+        {
+          "fighters": [
+            "Cory Sandhagen",
+            "TJ Dillashaw"
+          ],
+          "minimum_contacts": 0,
+          "review_note": "Sandhagen attributed his black eye to a possible uncalled poke in a later interview.",
+          "evidence": [
+            "https://www.mmafighting.com/2021/7/27/22595549/cory-sandhagen-on-controversial-loss-to-t-j-dillashaw-i-dont-feel-like-i-got-beat-in-a-fight"
+          ]
+        },
+        {
+          "fighters": [
+            "Kyler Phillips",
+            "Raulian Paiva"
+          ],
+          "minimum_contacts": 0
+        },
+        {
+          "fighters": [
+            "Darren Elkins",
+            "Darrick Minner"
+          ],
+          "minimum_contacts": 0
+        },
+        {
+          "fighters": [
+            "Miranda Maverick",
+            "Maycee Barber"
+          ],
+          "minimum_contacts": 0
+        },
+        {
+          "fighters": [
+            "Adrian Yanez",
+            "Randy Costa"
+          ],
+          "minimum_contacts": 0
+        }
+      ],
+      "additional_report": "https://411mania.com/mma/ufc-on-espn-27-report-dillashaw-wins-7-24-21/"
+    },
+    {
+      "date": "2021-07-31",
+      "event": "UFC Fight Night: Hall vs. Strickland",
+      "card_source": "https://d29dxerjsp82wz.cloudfront.net/api/v3/event/live/1042.json",
+      "round_reports": [
+        "https://www.sherdog.com/news/news/UFC-on-ESPN-28-Hall-vs-Strickland-PlaybyPlay-Results-Round-Scoring-180831",
+        "https://www.mmarising.com/articles/2021/07/31/ufc-on-espn-28-hall-vs-strickland-live-play-by-play-results/"
+      ],
+      "bouts": [
+        {
+          "fighters": [
+            "Uriah Hall",
+            "Sean Strickland"
+          ],
+          "minimum_contacts": 0
+        },
+        {
+          "fighters": [
+            "Cheyanne Vlismas",
+            "Gloria de Paula"
+          ],
+          "minimum_contacts": 0
+        },
+        {
+          "fighters": [
+            "Niklas Stolze",
+            "Jared Gooden"
+          ],
+          "minimum_contacts": 0
+        },
+        {
+          "fighters": [
+            "Melsik Baghdasaryan",
+            "Collin Anglin"
+          ],
+          "minimum_contacts": 0,
+          "review_note": "The account describes a possible poke in the Baghdasaryan–Anglin bout.",
+          "evidence": [
+            "https://www.sherdog.com/news/news/UFC-on-ESPN-28-Hall-vs-Strickland-PlaybyPlay-Results-Round-Scoring-180831"
+          ]
+        },
+        {
+          "fighters": [
+            "Jason Witt",
+            "Bryan Barberena"
+          ],
+          "minimum_contacts": 0
+        }
+      ]
+    },
+    {
+      "date": "2021-08-07",
+      "event": "UFC 265: Lewis vs. Gane",
+      "card_source": "https://d29dxerjsp82wz.cloudfront.net/api/v3/event/live/1037.json",
+      "round_reports": [
+        "https://www.sherdog.com/news/news/UFC-265-Lewis-vs-Gane-PlaybyPlay-Results-Round-Scoring-180937",
+        "https://www.mmarising.com/articles/2021/08/07/ufc-265-lewis-vs-gane-live-play-by-play-results/"
+      ],
+      "bouts": [
+        {
+          "fighters": [
+            "Derrick Lewis",
+            "Ciryl Gane"
+          ],
+          "minimum_contacts": 2,
+          "review_note": "Broadcast reporting identified two contacts by Lewis on Gane, in separate rounds. Lewis's own first-round complaint was ruled a punch.",
+          "evidence": [
+            "https://www.postwrestling.com/2021/08/08/ufc-265-report-ciryl-gane-stops-derrick-lewis-to-claim-interim-heavyweight-championship/",
+            "https://www.sherdog.com/news/news/UFC-265-Lewis-vs-Gane-PlaybyPlay-Results-Round-Scoring-180937"
+          ]
+        },
+        {
+          "fighters": [
+            "José Aldo",
+            "Pedro Munhoz"
+          ],
+          "minimum_contacts": 0
+        },
+        {
+          "fighters": [
+            "Michael Chiesa",
+            "Vicente Luque"
+          ],
+          "minimum_contacts": 0
+        },
+        {
+          "fighters": [
+            "Tecia Pennington",
+            "Angela Hill"
+          ],
+          "minimum_contacts": 0
+        },
+        {
+          "fighters": [
+            "Song Yadong",
+            "Casey Kenney"
+          ],
+          "minimum_contacts": 0
+        }
+      ],
+      "additional_report": "https://411mania.com/mma/411s-ufc-265-report-gane-stops-lewis/"
+    },
+    {
+      "date": "2021-08-21",
+      "event": "UFC Fight Night: Cannonier vs. Gastelum",
+      "card_source": "https://d29dxerjsp82wz.cloudfront.net/api/v3/event/live/1039.json",
+      "round_reports": [
+        "https://www.sherdog.com/news/news/UFC-on-ESPN-29-Cannonier-vs-Gastelum-PlaybyPlay-Results-Round-Scoring-181211",
+        "https://www.mmarising.com/articles/2021/08/21/ufc-on-espn-29-cannonier-vs-gastelum-live-play-by-play-results/"
+      ],
+      "bouts": [
+        {
+          "fighters": [
+            "Jared Cannonier",
+            "Kelvin Gastelum"
+          ],
+          "minimum_contacts": 0,
+          "review_note": "Cannonier protested. The report qualifies the contact.",
+          "evidence": [
+            "https://www.sherdog.com/news/news/UFC-on-ESPN-29-Cannonier-vs-Gastelum-PlaybyPlay-Results-Round-Scoring-181211"
+          ]
+        },
+        {
+          "fighters": [
+            "Clay Guida",
+            "Mark Madsen"
+          ],
+          "minimum_contacts": 0
+        },
+        {
+          "fighters": [
+            "Parker Porter",
+            "Chase Sherman"
+          ],
+          "minimum_contacts": 0
+        },
+        {
+          "fighters": [
+            "Trevin Jones",
+            "Saidyokub Kakhramonov"
+          ],
+          "minimum_contacts": 0
+        },
+        {
+          "fighters": [
+            "Vinc Pichel",
+            "Austin Hubbard"
+          ],
+          "minimum_contacts": 1,
+          "review_note": "Hubbard poked Pichel and the referee paused the fight.",
+          "evidence": [
+            "https://www.mmarising.com/articles/2021/08/21/ufc-on-espn-29-cannonier-vs-gastelum-live-play-by-play-results/",
+            "https://www.sherdog.com/news/news/UFC-on-ESPN-29-Cannonier-vs-Gastelum-PlaybyPlay-Results-Round-Scoring-181211"
+          ]
+        },
+        {
+          "fighters": [
+            "Alexandre Pantoja",
+            "Brandon Royval"
+          ],
+          "minimum_contacts": 0,
+          "review_note": "The play-by-play describes a poke to Royval but another report says the referee identified a legal punch.",
+          "evidence": [
+            "https://www.sherdog.com/news/news/UFC-on-ESPN-29-Cannonier-vs-Gastelum-PlaybyPlay-Results-Round-Scoring-181211",
+            "https://middleeasy.com/mma-news/pantoja-royval-highlights/"
+          ]
+        }
+      ],
+      "additional_report": "https://411mania.com/mma/ufc-fight-night-report-cannonier-wins-8-21-21/"
+    },
+    {
+      "date": "2021-08-28",
+      "event": "UFC Fight Night: Barboza vs. Chikadze",
+      "card_source": "https://d29dxerjsp82wz.cloudfront.net/api/v3/event/live/1045.json",
+      "round_reports": [
+        "https://www.sherdog.com/news/news/UFC-on-ESPN-30-Barboza-vs-Chikadze-PlaybyPlay-Results-Round-Scoring-181355",
+        "https://www.mmarising.com/articles/2021/08/28/ufc-on-espn-30-barboza-vs-chikadze-live-play-by-play-results/"
+      ],
+      "bouts": [
+        {
+          "fighters": [
+            "Edson Barboza",
+            "Giga Chikadze"
+          ],
+          "minimum_contacts": 0
+        },
+        {
+          "fighters": [
+            "Bryan Battle",
+            "Gilbert Urbina"
+          ],
+          "minimum_contacts": 0
+        },
+        {
+          "fighters": [
+            "Ricky Turcios",
+            "Brady Hiestand"
+          ],
+          "minimum_contacts": 0
+        },
+        {
+          "fighters": [
+            "Kevin Lee",
+            "Daniel Rodriguez"
+          ],
+          "minimum_contacts": 0
+        },
+        {
+          "fighters": [
+            "Andre Petroski",
+            "Micheal Gillmore"
+          ],
+          "minimum_contacts": 0
+        },
+        {
+          "fighters": [
+            "Makhmud Muradov",
+            "Gerald Meerschaert"
+          ],
+          "minimum_contacts": 1,
+          "review_note": "Meerschaert poked Muradov during a first-round exchange.",
+          "evidence": [
+            "https://www.mmarising.com/articles/2021/08/28/ufc-on-espn-30-barboza-vs-chikadze-live-play-by-play-results/",
+            "https://411mania.com/mma/ufc-fight-night-report-chikadze-stops-barboza-8-28-21/",
+            "https://www.sherdog.com/news/news/UFC-on-ESPN-30-Barboza-vs-Chikadze-PlaybyPlay-Results-Round-Scoring-181355"
+          ]
+        }
+      ],
+      "additional_report": "https://411mania.com/mma/ufc-fight-night-report-chikadze-stops-barboza-8-28-21/"
+    },
+    {
+      "date": "2021-09-04",
+      "event": "UFC Fight Night: Brunson vs. Till",
+      "card_source": "https://d29dxerjsp82wz.cloudfront.net/api/v3/event/live/1046.json",
+      "round_reports": [
+        "https://www.sherdog.com/news/news/UFC-Fight-Night-191-Brunson-vs-Till-PlaybyPlay-Results-Round-Scoring-181525",
+        "https://www.mmarising.com/articles/2021/09/04/ufc-fight-night-191-brunson-vs-till-live-play-by-play-results/"
+      ],
+      "bouts": [
+        {
+          "fighters": [
+            "Derek Brunson",
+            "Darren Till"
+          ],
+          "minimum_contacts": 0
+        },
+        {
+          "fighters": [
+            "Tom Aspinall",
+            "Serghei Spivac"
+          ],
+          "minimum_contacts": 0
+        },
+        {
+          "fighters": [
+            "Alex Morono",
+            "David Zawada"
+          ],
+          "minimum_contacts": 0
+        },
+        {
+          "fighters": [
+            "Modestas Bukauskas",
+            "Khalil Rountree Jr."
+          ],
+          "minimum_contacts": 0
+        },
+        {
+          "fighters": [
+            "Paddy Pimblett",
+            "Luigi Vendramini"
+          ],
+          "minimum_contacts": 0
+        }
+      ]
+    },
+    {
+      "date": "2021-09-18",
+      "event": "UFC Fight Night: Smith vs. Spann",
+      "card_source": "https://d29dxerjsp82wz.cloudfront.net/api/v3/event/live/1048.json",
+      "round_reports": [
+        "https://www.sherdog.com/news/news/UFC-Fight-Night-192-Smith-vs-Spann-PlaybyPlay-Results-Round-Scoring-181751",
+        "https://www.mmarising.com/articles/2021/09/18/ufc-fight-night-192-smith-vs-spann-live-play-by-play-results/"
+      ],
+      "bouts": [
+        {
+          "fighters": [
+            "Anthony Smith",
+            "Ryan Spann"
+          ],
+          "minimum_contacts": 0
+        },
+        {
+          "fighters": [
+            "Ion Cutelaba",
+            "Devin Clark"
+          ],
+          "minimum_contacts": 0
+        },
+        {
+          "fighters": [
+            "Ariane da Silva",
+            "Mandy Böhm"
+          ],
+          "minimum_contacts": 0
+        },
+        {
+          "fighters": [
+            "Arman Tsarukyan",
+            "Christos Giagos"
+          ],
+          "minimum_contacts": 0
+        },
+        {
+          "fighters": [
+            "Nate Maness",
+            "Tony Gravely"
+          ],
+          "minimum_contacts": 0
+        },
+        {
+          "fighters": [
+            "Joaquin Buckley",
+            "Antonio Arroyo"
+          ],
+          "minimum_contacts": 0,
+          "review_note": "Buckley described a poke after the fight. No independent affirmative report located.",
+          "evidence": [
+            "https://411mania.com/mma/ufc-fight-night-report-smith-outclasses-spann-9-18-21/"
+          ]
+        }
+      ],
+      "additional_report": "https://411mania.com/mma/ufc-fight-night-report-smith-outclasses-spann-9-18-21/"
+    },
+    {
+      "date": "2021-09-25",
+      "event": "UFC 266: Volkanovski vs. Ortega",
+      "card_source": "https://d29dxerjsp82wz.cloudfront.net/api/v3/event/live/1038.json",
+      "round_reports": [
+        "https://www.sherdog.com/news/news/UFC-266-Volkanovski-vs-Ortega-PlaybyPlay-Results-Round-Scoring-181896",
+        "https://www.mmarising.com/articles/2021/09/25/ufc-266-volkanovski-vs-ortega-live-play-by-play-results/"
+      ],
+      "bouts": [
+        {
+          "fighters": [
+            "Alexander Volkanovski",
+            "Brian Ortega"
+          ],
+          "minimum_contacts": 0
+        },
+        {
+          "fighters": [
+            "Valentina Shevchenko",
+            "Lauren Murphy"
+          ],
+          "minimum_contacts": 0
+        },
+        {
+          "fighters": [
+            "Nick Diaz",
+            "Robbie Lawler"
+          ],
+          "minimum_contacts": 0
+        },
+        {
+          "fighters": [
+            "Curtis Blaydes",
+            "Jairzinho Rozenstruik"
+          ],
+          "minimum_contacts": 0
+        },
+        {
+          "fighters": [
+            "Jéssica Andrade",
+            "Cynthia Calvillo"
+          ],
+          "minimum_contacts": 0
+        }
+      ],
+      "additional_report": "https://411mania.com/mma/ufc-266-report-volkanovski-beats-ortega-in-instance-classic-9-25-21/"
+    },
+    {
+      "date": "2021-10-02",
+      "event": "UFC Fight Night: Santos vs. Walker",
+      "card_source": "https://d29dxerjsp82wz.cloudfront.net/api/v3/event/live/1049.json",
+      "round_reports": [
+        "https://www.sherdog.com/news/news/UFC-Fight-Night-193-Santos-vs-Walker-PlaybyPlay-Results-Round-Scoring-182074",
+        "https://www.mmarising.com/articles/2021/10/02/ufc-fight-night-193-santos-vs-walker-live-play-by-play-results/"
+      ],
+      "bouts": [
+        {
+          "fighters": [
+            "Thiago Santos",
+            "Johnny Walker"
+          ],
+          "minimum_contacts": 0
+        },
+        {
+          "fighters": [
+            "Kevin Holland",
+            "Kyle Daukaus"
+          ],
+          "minimum_contacts": 0
+        },
+        {
+          "fighters": [
+            "Alex Oliveira",
+            "Niko Price"
+          ],
+          "minimum_contacts": 0
+        },
+        {
+          "fighters": [
+            "Misha Cirkunov",
+            "Krzysztof Jotko"
+          ],
+          "minimum_contacts": 1,
+          "review_note": "Jotko poked Cirkunov as he attempted a knee.",
+          "evidence": [
+            "https://www.mmarising.com/articles/2021/10/02/ufc-fight-night-193-santos-vs-walker-live-play-by-play-results/",
+            "https://www.sherdog.com/news/news/UFC-Fight-Night-193-Santos-vs-Walker-PlaybyPlay-Results-Round-Scoring-182074"
+          ]
+        },
+        {
+          "fighters": [
+            "Alexander Hernandez",
+            "Mike Breeden"
+          ],
+          "minimum_contacts": 0
+        }
+      ],
+      "additional_report": "https://411mania.com/mma/411s-ufc-fight-night-report-santos-decisions-walker-10-02-21/"
+    },
+    {
+      "date": "2021-10-09",
+      "event": "UFC Fight Night: Dern vs. Rodriguez",
+      "card_source": "https://d29dxerjsp82wz.cloudfront.net/api/v3/event/live/1050.json",
+      "round_reports": [
+        "https://www.sherdog.com/news/news/UFC-Fight-Night-194-Dern-vs-Rodriguez-PlaybyPlay-Results-Round-Scoring-182213",
+        "https://www.mmarising.com/articles/2021/10/09/ufc-fight-night-194-dern-vs-rodriguez-live-play-by-play-results/"
+      ],
+      "bouts": [
+        {
+          "fighters": [
+            "Mackenzie Dern",
+            "Marina Rodriguez"
+          ],
+          "minimum_contacts": 0,
+          "review_note": "The reporter describes a possible graze to Dern.",
+          "evidence": [
+            "https://www.sherdog.com/news/news/UFC-Fight-Night-194-Dern-vs-Rodriguez-PlaybyPlay-Results-Round-Scoring-182213"
+          ]
+        },
+        {
+          "fighters": [
+            "Randy Brown",
+            "Jared Gooden"
+          ],
+          "minimum_contacts": 0,
+          "review_note": "An eye-poke timeout was reported, but Brown disputed finger contact and described a knuckle. Mechanism unresolved.",
+          "evidence": [
+            "https://www.sherdog.com/news/news/UFC-Fight-Night-194-Dern-vs-Rodriguez-PlaybyPlay-Results-Round-Scoring-182213"
+          ]
+        },
+        {
+          "fighters": [
+            "Tim Elliott",
+            "Matheus Nicolau"
+          ],
+          "minimum_contacts": 0
+        },
+        {
+          "fighters": [
+            "Sabina Mazo",
+            "Mariya Agapova"
+          ],
+          "minimum_contacts": 0
+        },
+        {
+          "fighters": [
+            "Chris Gutierrez",
+            "Felipe Colares"
+          ],
+          "minimum_contacts": 0
+        }
+      ]
+    },
+    {
+      "date": "2021-10-16",
+      "event": "UFC Fight Night: Ladd vs. Dumont",
+      "card_source": "https://d29dxerjsp82wz.cloudfront.net/api/v3/event/live/1055.json",
+      "round_reports": [
+        "https://www.sherdog.com/news/news/UFC-Fight-Night-195-Ladd-vs-Dumont-PlaybyPlay-Results-Round-Scoring-182412",
+        "https://www.mmarising.com/articles/2021/10/16/ufc-fight-night-195-ladd-vs-dumont-live-play-by-play-results/"
+      ],
+      "bouts": [
+        {
+          "fighters": [
+            "Aspen Ladd",
+            "Norma Dumont"
+          ],
+          "minimum_contacts": 0
+        },
+        {
+          "fighters": [
+            "Andrei Arlovski",
+            "Carlos Felipe"
+          ],
+          "minimum_contacts": 0,
+          "review_note": "The two Arlovski–Felipe sequences are described as complaints or possible contact.",
+          "evidence": [
+            "https://www.sherdog.com/news/news/UFC-Fight-Night-195-Ladd-vs-Dumont-PlaybyPlay-Results-Round-Scoring-182412"
+          ]
+        },
+        {
+          "fighters": [
+            "Jim Miller",
+            "Erick Gonzalez"
+          ],
+          "minimum_contacts": 0
+        },
+        {
+          "fighters": [
+            "Manon Fiorot",
+            "Mayra Bueno Silva"
+          ],
+          "minimum_contacts": 0
+        },
+        {
+          "fighters": [
+            "Nate Landwehr",
+            "Ludovít Klein"
+          ],
+          "minimum_contacts": 0
+        }
+      ],
+      "additional_report": "https://411mania.com/mma/ufc-fight-night-report-dumont-decisions-ladd-10-16-21/"
+    },
+    {
+      "date": "2021-10-23",
+      "event": "UFC Fight Night: Costa vs. Vettori",
+      "card_source": "https://d29dxerjsp82wz.cloudfront.net/api/v3/event/live/1056.json",
+      "round_reports": [
+        "https://www.sherdog.com/news/news/UFC-Fight-Night-196-Costa-vs-Vettori-PlaybyPlay-Results-Round-Scoring-182557",
+        "https://www.mmarising.com/articles/2021/10/23/ufc-fight-night-196-costa-vs-vettori-live-play-by-play-results/"
+      ],
+      "bouts": [
+        {
+          "fighters": [
+            "Paulo Costa",
+            "Marvin Vettori"
+          ],
+          "minimum_contacts": 2,
+          "review_note": "One poke drew a point deduction. A second was reported after the restart and Vettori waved off another timeout.",
+          "evidence": [
+            "https://www.mmarising.com/articles/2021/10/23/ufc-fight-night-196-costa-vs-vettori-live-play-by-play-results/",
+            "https://cagesidepress.com/2021/10/23/ufc-vegas-41-results-marvin-vettori-defeats-paulo-costa-via-decision/"
+          ]
+        },
+        {
+          "fighters": [
+            "Grant Dawson",
+            "Ricky Glenn"
+          ],
+          "minimum_contacts": 0
+        },
+        {
+          "fighters": [
+            "Jessica-Rose Clark",
+            "Joselyne Edwards"
+          ],
+          "minimum_contacts": 0
+        },
+        {
+          "fighters": [
+            "Alex Caceres",
+            "Seungwoo Choi"
+          ],
+          "minimum_contacts": 0,
+          "review_note": "Choi complained of contact. The report does not affirm a poke.",
+          "evidence": [
+            "https://www.sherdog.com/news/news/UFC-Fight-Night-196-Costa-vs-Vettori-PlaybyPlay-Results-Round-Scoring-182557"
+          ]
+        },
+        {
+          "fighters": [
+            "Francisco Trinaldo",
+            "Dwight Grant"
+          ],
+          "minimum_contacts": 1,
+          "review_note": "Trinaldo poked Grant and lost a point. Reports disagree on whether the earlier warning also involved contact.",
+          "evidence": [
+            "https://www.mmarising.com/articles/2021/10/23/ufc-fight-night-196-costa-vs-vettori-live-play-by-play-results/",
+            "https://www.sherdog.com/news/news/UFC-Fight-Night-196-Costa-vs-Vettori-PlaybyPlay-Results-Round-Scoring-182557",
+            "https://www.postwrestling.com/2021/10/23/ufc-fight-night-report-marvin-vettori-defeats-paulo-costa-in-a-five-round-war/"
+          ]
+        },
+        {
+          "fighters": [
+            "Nicolae Negumereanu",
+            "Ike Villanueva"
+          ],
+          "minimum_contacts": 0
+        }
+      ],
+      "additional_report": "https://411mania.com/mma/ufc-fight-night-report-vettori-beats-costa-10-23-21/"
+    },
+    {
+      "date": "2021-10-30",
+      "event": "UFC 267: Blachowicz vs. Teixeira",
+      "card_source": "https://d29dxerjsp82wz.cloudfront.net/api/v3/event/live/1054.json",
+      "round_reports": [
+        "https://www.sherdog.com/news/news/UFC-267-Blachowicz-vs-Teixeira-PlaybyPlay-Results-Round-Scoring-182686",
+        "https://www.mmarising.com/articles/2021/10/30/ufc-267-blachowicz-vs-teixeira-live-play-by-play-results/"
+      ],
+      "bouts": [
+        {
+          "fighters": [
+            "Jan Błachowicz",
+            "Glover Teixeira"
+          ],
+          "minimum_contacts": 0
+        },
+        {
+          "fighters": [
+            "Petr Yan",
+            "Cory Sandhagen"
+          ],
+          "minimum_contacts": 1,
+          "review_note": "Yan poked Sandhagen. A later near miss is excluded.",
+          "evidence": [
+            "https://www.sherdog.com/news/news/UFC-267-Blachowicz-vs-Teixeira-PlaybyPlay-Results-Round-Scoring-182686"
+          ]
+        },
+        {
+          "fighters": [
+            "Islam Makhachev",
+            "Dan Hooker"
+          ],
+          "minimum_contacts": 0
+        },
+        {
+          "fighters": [
+            "Alexander Volkov",
+            "Marcin Tybura"
+          ],
+          "minimum_contacts": 0
+        },
+        {
+          "fighters": [
+            "Li Jingliang",
+            "Khamzat Chimaev"
+          ],
+          "minimum_contacts": 0
+        },
+        {
+          "fighters": [
+            "Magomed Ankalaev",
+            "Volkan Oezdemir"
+          ],
+          "minimum_contacts": 0
+        }
+      ],
+      "additional_report": "https://411mania.com/mma/ufc-267-report-teixeira-claims-gold-10-30-21/"
+    },
+    {
+      "date": "2021-11-06",
+      "event": "UFC 268: Usman vs. Covington 2",
+      "card_source": "https://d29dxerjsp82wz.cloudfront.net/api/v3/event/live/1051.json",
+      "round_reports": [
+        "https://www.sherdog.com/news/news/UFC-268-Usman-vs-Covington-2-PlaybyPlay-Results-Round-Scoring-182808",
+        "https://www.mmarising.com/articles/2021/11/06/ufc-268-usman-vs-covington-2-live-play-by-play-results/"
+      ],
+      "bouts": [
+        {
+          "fighters": [
+            "Kamaru Usman",
+            "Colby Covington"
+          ],
+          "minimum_contacts": 1,
+          "review_note": "Usman poked Covington late in the fifth round.",
+          "evidence": [
+            "https://www.mmarising.com/articles/2021/11/06/ufc-268-usman-vs-covington-2-live-play-by-play-results/",
+            "https://www.sherdog.com/news/news/UFC-268-Usman-vs-Covington-2-PlaybyPlay-Results-Round-Scoring-182808"
+          ]
+        },
+        {
+          "fighters": [
+            "Rose Namajunas",
+            "Zhang Weili"
+          ],
+          "minimum_contacts": 0
+        },
+        {
+          "fighters": [
+            "Frankie Edgar",
+            "Marlon Vera"
+          ],
+          "minimum_contacts": 0
+        },
+        {
+          "fighters": [
+            "Shane Burgos",
+            "Billy Quarantillo"
+          ],
+          "minimum_contacts": 1,
+          "review_note": "Burgos poked Quarantillo in the third round.",
+          "evidence": [
+            "https://www.mmarising.com/articles/2021/11/06/ufc-268-usman-vs-covington-2-live-play-by-play-results/",
+            "https://www.sherdog.com/news/news/UFC-268-Usman-vs-Covington-2-PlaybyPlay-Results-Round-Scoring-182808"
+          ]
+        },
+        {
+          "fighters": [
+            "Justin Gaethje",
+            "Michael Chandler"
+          ],
+          "minimum_contacts": 1,
+          "review_note": "Chandler poked Gaethje in an exchange.",
+          "evidence": [
+            "https://www.mmarising.com/articles/2021/11/06/ufc-268-usman-vs-covington-2-live-play-by-play-results/",
+            "https://411mania.com/mma/ufc-268-report-usman-retains-11-06-21/"
+          ]
+        }
+      ],
+      "additional_report": "https://411mania.com/mma/ufc-268-report-usman-retains-11-06-21/"
+    },
+    {
+      "date": "2021-11-13",
+      "event": "UFC Fight Night: Holloway vs. Rodriguez",
+      "card_source": "https://d29dxerjsp82wz.cloudfront.net/api/v3/event/live/1062.json",
+      "round_reports": [
+        "https://www.sherdog.com/news/news/UFC-Fight-Night-197-Holloway-vs-Rodriguez-PlaybyPlay-Results-Round-Scoring-182956",
+        "https://www.mmarising.com/articles/2021/11/13/ufc-fight-night-197-holloway-vs-rodriguez-play-by-play-results/"
+      ],
+      "bouts": [
+        {
+          "fighters": [
+            "Max Holloway",
+            "Yair Rodriguez"
+          ],
+          "minimum_contacts": 2,
+          "review_note": "Separate thumb/finger contacts were reported in opposite directions. The reports differ about the position of Holloway's fist on the first contact.",
+          "evidence": [
+            "https://www.mmarising.com/articles/2021/11/13/ufc-fight-night-197-holloway-vs-rodriguez-play-by-play-results/",
+            "https://www.sherdog.com/news/news/UFC-Fight-Night-197-Holloway-vs-Rodriguez-PlaybyPlay-Results-Round-Scoring-182956",
+            "https://411mania.com/mma/ufc-fight-night-report-holloway-outlasts-rodriguez-11-13-21/"
+          ]
+        },
+        {
+          "fighters": [
+            "Ben Rothwell",
+            "Marcos Rogerio de Lima"
+          ],
+          "minimum_contacts": 0
+        },
+        {
+          "fighters": [
+            "Felicia Spencer",
+            "Leah Letson"
+          ],
+          "minimum_contacts": 0
+        },
+        {
+          "fighters": [
+            "Miguel Baeza",
+            "Khaos Williams"
+          ],
+          "minimum_contacts": 0
+        },
+        {
+          "fighters": [
+            "Song Yadong",
+            "Julio Arce"
+          ],
+          "minimum_contacts": 0
+        }
+      ],
+      "additional_report": "https://411mania.com/mma/ufc-fight-night-report-holloway-outlasts-rodriguez-11-13-21/"
+    },
+    {
+      "date": "2021-11-20",
+      "event": "UFC Fight Night: Vieira vs. Tate",
+      "card_source": "https://411mania.com/mma/ufc-fight-night-report-vieira-outlasts-bloodied-tate-11-20-21/",
+      "round_reports": [
+        "https://411mania.com/mma/ufc-fight-night-report-vieira-outlasts-bloodied-tate-11-20-21/"
+      ],
+      "bouts": [
+        {
+          "fighters": [
+            "Ketlen Vieira",
+            "Miesha Tate"
+          ],
+          "minimum_contacts": 1,
+          "evidence": [
+            "https://411mania.com/mma/ufc-fight-night-report-vieira-outlasts-bloodied-tate-11-20-21/",
+            "https://www.mmafighting.com/2021/11/20/22793459/miesha-tate-vs-ketlen-vieira-full-fight-video-highlights-ufc-vegas-43"
+          ]
+        },
+        {
+          "fighters": [
+            "Sean Brady",
+            "Michael Chiesa"
+          ],
+          "minimum_contacts": 2,
+          "evidence": [
+            "https://411mania.com/mma/ufc-fight-night-report-vieira-outlasts-bloodied-tate-11-20-21/",
+            "https://www.yardbarker.com/mma/articles/ufc_322s_jack_della_maddalena_and_sean_brady_offer_solutions_to_reduce_eye_pokes/s1_17730_43063237",
+            "https://www.ufc.com/news/ufc-fight-night-vieira-vs-tate-results-highlights-winners-interviews-ufc-vegas-43"
+          ]
+        },
+        {
+          "fighters": [
+            "Taila Santos",
+            "Joanne Wood"
+          ],
+          "minimum_contacts": 0
+        },
+        {
+          "fighters": [
+            "Kyung Ho Kang",
+            "Rani Yahya"
+          ],
+          "minimum_contacts": 0
+        },
+        {
+          "fighters": [
+            "Davey Grant",
+            "Adrian Yanez"
+          ],
+          "minimum_contacts": 1,
+          "evidence": [
+            "https://411mania.com/mma/ufc-fight-night-report-vieira-outlasts-bloodied-tate-11-20-21/"
+          ]
+        }
+      ]
+    },
+    {
+      "date": "2021-12-04",
+      "event": "UFC on ESPN: Font vs. Aldo",
+      "card_source": "https://411mania.com/mma/ufc-fight-night-report-aldo-wins-12-04-21/",
+      "round_reports": [
+        "https://411mania.com/mma/ufc-fight-night-report-aldo-wins-12-04-21/"
+      ],
+      "bouts": [
+        {
+          "fighters": [
+            "Rob Font",
+            "Jose Aldo"
+          ],
+          "minimum_contacts": 0
+        },
+        {
+          "fighters": [
+            "Rafael Fiziev",
+            "Brad Riddell"
+          ],
+          "minimum_contacts": 0
+        },
+        {
+          "fighters": [
+            "Jimmy Crute",
+            "Jamahal Hill"
+          ],
+          "minimum_contacts": 0
+        },
+        {
+          "fighters": [
+            "Clay Guida",
+            "Leonardo Santos"
+          ],
+          "minimum_contacts": 0
+        },
+        {
+          "fighters": [
+            "Brendan Allen",
+            "Chris Curtis"
+          ],
+          "minimum_contacts": 0
+        },
+        {
+          "fighters": [
+            "Mickey Gall",
+            "Alex Morono"
+          ],
+          "minimum_contacts": 0
+        }
+      ]
+    },
+    {
+      "date": "2021-12-11",
+      "event": "UFC 269",
+      "card_source": "https://411mania.com/mma/ufc-269-report-oliveira-retains-and-pena-upsets-nunes-12-11-21/",
+      "round_reports": [
+        "https://411mania.com/mma/ufc-269-report-oliveira-retains-and-pena-upsets-nunes-12-11-21/"
+      ],
+      "bouts": [
+        {
+          "fighters": [
+            "Charles Oliveira",
+            "Dustin Poirier"
+          ],
+          "minimum_contacts": 0
+        },
+        {
+          "fighters": [
+            "Amanda Nunes",
+            "Julianna Pena"
+          ],
+          "minimum_contacts": 0
+        },
+        {
+          "fighters": [
+            "Geoff Neal",
+            "Santiago Ponzinibbio"
+          ],
+          "minimum_contacts": 0
+        },
+        {
+          "fighters": [
+            "Cody Garbrandt",
+            "Kai Kara-France"
+          ],
+          "minimum_contacts": 0
+        },
+        {
+          "fighters": [
+            "Sean O’Malley",
+            "Raulian Paiva"
+          ],
+          "minimum_contacts": 0
+        }
+      ]
+    },
+    {
+      "date": "2021-12-18",
+      "event": "UFC Fight Night: Lewis vs. Daukaus",
+      "card_source": "https://411mania.com/mma/ufc-fight-night-report-lewis-wins-12-18-21/",
+      "round_reports": [
+        "https://411mania.com/mma/ufc-fight-night-report-lewis-wins-12-18-21/"
+      ],
+      "bouts": [
+        {
+          "fighters": [
+            "Derrick Lewis",
+            "Chris Daukaus"
+          ],
+          "minimum_contacts": 0
+        },
+        {
+          "fighters": [
+            "Belal Muhammad",
+            "Stephen Thompson"
+          ],
+          "minimum_contacts": 0
+        },
+        {
+          "fighters": [
+            "Angela Hill",
+            "Amanda Lemos"
+          ],
+          "minimum_contacts": 0
+        },
+        {
+          "fighters": [
+            "Raphael Assuncao",
+            "Ricky Simon"
+          ],
+          "minimum_contacts": 0
+        },
+        {
+          "fighters": [
+            "Diego Ferreira",
+            "Mateusz Gamrot"
+          ],
+          "minimum_contacts": 0
+        },
+        {
+          "fighters": [
+            "Darren Elkins",
+            "Cub Swanson"
+          ],
+          "minimum_contacts": 0
+        }
+      ]
+    }
+  ]
+}

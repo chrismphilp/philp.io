@@ -1,0 +1,1262 @@
+{
+  "scope": "Completed UFC main-card bouts. Periods run from 1 June to 14 February inclusive using US card billing dates. The matched comparison includes every card through 15 November, then only non-numbered events. Glove exposure in 2024–25 is inferred from the reported policy by card type. Other periods use identical inclusion rules. Counts are minimum supported contacts and distinct affected bouts from fight reports. Repeated contacts count separately.",
+  "sources": [
+    "https://www.ufc.com/news/ufc-announces-transformative-redesign-ufc-official-fight-glove",
+    "https://www.mmafighting.com/2025/2/15/24366410/ufc-officially-abandons-new-glove-design-returns-to-old-gloves-for-all-events-moving-forward",
+    "annual-2021.json",
+    "sources.json"
+  ],
+  "periods": [
+    {
+      "start": "2021-06-01",
+      "end": "2022-02-14",
+      "matched": {
+        "events": 26,
+        "bouts": 142,
+        "affected": 18,
+        "contacts": 23
+      },
+      "all_cards": {
+        "events": 29,
+        "bouts": 157,
+        "affected": 20,
+        "contacts": 26
+      },
+      "events": [
+        {
+          "date": "2021-06-05",
+          "name": "UFC Fight Night: Rozenstruik vs. Sakai",
+          "bouts": 6,
+          "affected": 0,
+          "contacts": 0,
+          "include_in_glove_comparison": true
+        },
+        {
+          "date": "2021-06-12",
+          "name": "UFC 263: Adesanya vs. Vettori 2",
+          "bouts": 5,
+          "affected": 1,
+          "contacts": 1,
+          "include_in_glove_comparison": true
+        },
+        {
+          "date": "2021-06-19",
+          "name": "UFC Fight Night: The Korean Zombie vs. Ige",
+          "bouts": 6,
+          "affected": 0,
+          "contacts": 0,
+          "include_in_glove_comparison": true
+        },
+        {
+          "date": "2021-06-26",
+          "name": "UFC Fight Night: Gane vs. Volkov",
+          "bouts": 6,
+          "affected": 2,
+          "contacts": 3,
+          "include_in_glove_comparison": true
+        },
+        {
+          "date": "2021-07-10",
+          "name": "UFC 264: Poirier vs. McGregor 3",
+          "bouts": 5,
+          "affected": 0,
+          "contacts": 0,
+          "include_in_glove_comparison": true
+        },
+        {
+          "date": "2021-07-17",
+          "name": "UFC Fight Night: Makhachev vs. Moises",
+          "bouts": 5,
+          "affected": 0,
+          "contacts": 0,
+          "include_in_glove_comparison": true
+        },
+        {
+          "date": "2021-07-24",
+          "name": "UFC Fight Night: Sandhagen vs. Dillashaw",
+          "bouts": 5,
+          "affected": 0,
+          "contacts": 0,
+          "include_in_glove_comparison": true
+        },
+        {
+          "date": "2021-07-31",
+          "name": "UFC Fight Night: Hall vs. Strickland",
+          "bouts": 5,
+          "affected": 0,
+          "contacts": 0,
+          "include_in_glove_comparison": true
+        },
+        {
+          "date": "2021-08-07",
+          "name": "UFC 265: Lewis vs. Gane",
+          "bouts": 5,
+          "affected": 1,
+          "contacts": 2,
+          "include_in_glove_comparison": true
+        },
+        {
+          "date": "2021-08-21",
+          "name": "UFC Fight Night: Cannonier vs. Gastelum",
+          "bouts": 6,
+          "affected": 1,
+          "contacts": 1,
+          "include_in_glove_comparison": true
+        },
+        {
+          "date": "2021-08-28",
+          "name": "UFC Fight Night: Barboza vs. Chikadze",
+          "bouts": 6,
+          "affected": 1,
+          "contacts": 1,
+          "include_in_glove_comparison": true
+        },
+        {
+          "date": "2021-09-04",
+          "name": "UFC Fight Night: Brunson vs. Till",
+          "bouts": 5,
+          "affected": 0,
+          "contacts": 0,
+          "include_in_glove_comparison": true
+        },
+        {
+          "date": "2021-09-18",
+          "name": "UFC Fight Night: Smith vs. Spann",
+          "bouts": 6,
+          "affected": 0,
+          "contacts": 0,
+          "include_in_glove_comparison": true
+        },
+        {
+          "date": "2021-09-25",
+          "name": "UFC 266: Volkanovski vs. Ortega",
+          "bouts": 5,
+          "affected": 0,
+          "contacts": 0,
+          "include_in_glove_comparison": true
+        },
+        {
+          "date": "2021-10-02",
+          "name": "UFC Fight Night: Santos vs. Walker",
+          "bouts": 5,
+          "affected": 1,
+          "contacts": 1,
+          "include_in_glove_comparison": true
+        },
+        {
+          "date": "2021-10-09",
+          "name": "UFC Fight Night: Dern vs. Rodriguez",
+          "bouts": 5,
+          "affected": 0,
+          "contacts": 0,
+          "include_in_glove_comparison": true
+        },
+        {
+          "date": "2021-10-16",
+          "name": "UFC Fight Night: Ladd vs. Dumont",
+          "bouts": 5,
+          "affected": 0,
+          "contacts": 0,
+          "include_in_glove_comparison": true
+        },
+        {
+          "date": "2021-10-23",
+          "name": "UFC Fight Night: Costa vs. Vettori",
+          "bouts": 6,
+          "affected": 2,
+          "contacts": 3,
+          "include_in_glove_comparison": true
+        },
+        {
+          "date": "2021-10-30",
+          "name": "UFC 267: Blachowicz vs. Teixeira",
+          "bouts": 6,
+          "affected": 1,
+          "contacts": 1,
+          "include_in_glove_comparison": true
+        },
+        {
+          "date": "2021-11-06",
+          "name": "UFC 268: Usman vs. Covington 2",
+          "bouts": 5,
+          "affected": 3,
+          "contacts": 3,
+          "include_in_glove_comparison": true
+        },
+        {
+          "date": "2021-11-13",
+          "name": "UFC Fight Night: Holloway vs. Rodriguez",
+          "bouts": 5,
+          "affected": 1,
+          "contacts": 2,
+          "include_in_glove_comparison": true
+        },
+        {
+          "date": "2021-11-20",
+          "name": "UFC Fight Night: Vieira vs. Tate",
+          "bouts": 5,
+          "affected": 3,
+          "contacts": 4,
+          "include_in_glove_comparison": true
+        },
+        {
+          "date": "2021-12-04",
+          "name": "UFC on ESPN: Font vs. Aldo",
+          "bouts": 6,
+          "affected": 0,
+          "contacts": 0,
+          "include_in_glove_comparison": true
+        },
+        {
+          "date": "2021-12-11",
+          "name": "UFC 269",
+          "bouts": 5,
+          "affected": 0,
+          "contacts": 0,
+          "include_in_glove_comparison": false
+        },
+        {
+          "date": "2021-12-18",
+          "name": "UFC Fight Night: Lewis vs. Daukaus",
+          "bouts": 6,
+          "affected": 0,
+          "contacts": 0,
+          "include_in_glove_comparison": true
+        },
+        {
+          "date": "2022-01-15",
+          "name": "UFC on ESPN: Kattar vs. Chikadze",
+          "bouts": 6,
+          "affected": 1,
+          "contacts": 1,
+          "include_in_glove_comparison": true
+        },
+        {
+          "date": "2022-01-22",
+          "name": "UFC 270",
+          "bouts": 5,
+          "affected": 0,
+          "contacts": 0,
+          "include_in_glove_comparison": false
+        },
+        {
+          "date": "2022-02-05",
+          "name": "UFC Fight Night: Hermansson vs. Strickland",
+          "bouts": 6,
+          "affected": 0,
+          "contacts": 0,
+          "include_in_glove_comparison": true
+        },
+        {
+          "date": "2022-02-12",
+          "name": "UFC 271",
+          "bouts": 5,
+          "affected": 2,
+          "contacts": 3,
+          "include_in_glove_comparison": false
+        }
+      ]
+    },
+    {
+      "start": "2022-06-01",
+      "end": "2023-02-14",
+      "matched": {
+        "events": 26,
+        "bouts": 143,
+        "affected": 8,
+        "contacts": 8
+      },
+      "all_cards": {
+        "events": 29,
+        "bouts": 158,
+        "affected": 11,
+        "contacts": 12
+      },
+      "events": [
+        {
+          "date": "2022-06-04",
+          "name": "UFC Fight Night: Volkov vs. Rozenstruik",
+          "bouts": 6,
+          "affected": 1,
+          "contacts": 1,
+          "include_in_glove_comparison": true
+        },
+        {
+          "date": "2022-06-11",
+          "name": "UFC 275",
+          "bouts": 5,
+          "affected": 1,
+          "contacts": 1,
+          "include_in_glove_comparison": true
+        },
+        {
+          "date": "2022-06-18",
+          "name": "UFC on ESPN: Kattar vs. Emmett",
+          "bouts": 6,
+          "affected": 0,
+          "contacts": 0,
+          "include_in_glove_comparison": true
+        },
+        {
+          "date": "2022-06-25",
+          "name": "UFC on ESPN: Tsarukyan vs. Gamrot",
+          "bouts": 6,
+          "affected": 0,
+          "contacts": 0,
+          "include_in_glove_comparison": true
+        },
+        {
+          "date": "2022-07-02",
+          "name": "UFC 276",
+          "bouts": 5,
+          "affected": 2,
+          "contacts": 2,
+          "include_in_glove_comparison": true
+        },
+        {
+          "date": "2022-07-09",
+          "name": "UFC on ESPN: dos Anjos vs. Fiziev",
+          "bouts": 6,
+          "affected": 1,
+          "contacts": 1,
+          "include_in_glove_comparison": true
+        },
+        {
+          "date": "2022-07-16",
+          "name": "UFC on ABC: Ortega vs. Rodriguez",
+          "bouts": 6,
+          "affected": 0,
+          "contacts": 0,
+          "include_in_glove_comparison": true
+        },
+        {
+          "date": "2022-07-23",
+          "name": "UFC Fight Night: Blaydes vs. Aspinall",
+          "bouts": 6,
+          "affected": 0,
+          "contacts": 0,
+          "include_in_glove_comparison": true
+        },
+        {
+          "date": "2022-07-30",
+          "name": "UFC 277",
+          "bouts": 5,
+          "affected": 0,
+          "contacts": 0,
+          "include_in_glove_comparison": true
+        },
+        {
+          "date": "2022-08-06",
+          "name": "UFC on ESPN: Santos vs. Hill",
+          "bouts": 6,
+          "affected": 0,
+          "contacts": 0,
+          "include_in_glove_comparison": true
+        },
+        {
+          "date": "2022-08-13",
+          "name": "UFC on ESPN: Vera vs. Cruz",
+          "bouts": 6,
+          "affected": 0,
+          "contacts": 0,
+          "include_in_glove_comparison": true
+        },
+        {
+          "date": "2022-08-20",
+          "name": "UFC 278",
+          "bouts": 5,
+          "affected": 2,
+          "contacts": 2,
+          "include_in_glove_comparison": true
+        },
+        {
+          "date": "2022-09-03",
+          "name": "UFC Fight Night: Gane vs. Tuivasa",
+          "bouts": 6,
+          "affected": 1,
+          "contacts": 1,
+          "include_in_glove_comparison": true
+        },
+        {
+          "date": "2022-09-10",
+          "name": "UFC 279",
+          "bouts": 5,
+          "affected": 0,
+          "contacts": 0,
+          "include_in_glove_comparison": true
+        },
+        {
+          "date": "2022-09-17",
+          "name": "UFC Fight Night: Sandhagen vs. Song",
+          "bouts": 6,
+          "affected": 0,
+          "contacts": 0,
+          "include_in_glove_comparison": true
+        },
+        {
+          "date": "2022-10-01",
+          "name": "UFC Fight Night: Dern vs. Yan",
+          "bouts": 5,
+          "affected": 0,
+          "contacts": 0,
+          "include_in_glove_comparison": true
+        },
+        {
+          "date": "2022-10-15",
+          "name": "UFC Fight Night: Grasso vs. Araujo",
+          "bouts": 5,
+          "affected": 0,
+          "contacts": 0,
+          "include_in_glove_comparison": true
+        },
+        {
+          "date": "2022-10-22",
+          "name": "UFC 280",
+          "bouts": 5,
+          "affected": 0,
+          "contacts": 0,
+          "include_in_glove_comparison": true
+        },
+        {
+          "date": "2022-10-29",
+          "name": "UFC Fight Night: Kattar vs. Allen",
+          "bouts": 5,
+          "affected": 0,
+          "contacts": 0,
+          "include_in_glove_comparison": true
+        },
+        {
+          "date": "2022-11-05",
+          "name": "UFC Fight Night: Rodriguez vs. Lemos",
+          "bouts": 5,
+          "affected": 0,
+          "contacts": 0,
+          "include_in_glove_comparison": true
+        },
+        {
+          "date": "2022-11-12",
+          "name": "UFC 281",
+          "bouts": 5,
+          "affected": 0,
+          "contacts": 0,
+          "include_in_glove_comparison": true
+        },
+        {
+          "date": "2022-11-19",
+          "name": "UFC Fight Night: Nzechukwu vs. Cutelaba",
+          "bouts": 5,
+          "affected": 0,
+          "contacts": 0,
+          "include_in_glove_comparison": true
+        },
+        {
+          "date": "2022-12-03",
+          "name": "UFC on ESPN: Thompson vs. Holland",
+          "bouts": 7,
+          "affected": 0,
+          "contacts": 0,
+          "include_in_glove_comparison": true
+        },
+        {
+          "date": "2022-12-10",
+          "name": "UFC 282",
+          "bouts": 5,
+          "affected": 2,
+          "contacts": 2,
+          "include_in_glove_comparison": false
+        },
+        {
+          "date": "2022-12-17",
+          "name": "UFC Fight Night: Cannonier vs. Strickland",
+          "bouts": 6,
+          "affected": 0,
+          "contacts": 0,
+          "include_in_glove_comparison": true
+        },
+        {
+          "date": "2023-01-14",
+          "name": "UFC Fight Night: Strickland vs Imavov",
+          "bouts": 5,
+          "affected": 0,
+          "contacts": 0,
+          "include_in_glove_comparison": true
+        },
+        {
+          "date": "2023-01-21",
+          "name": "UFC 283",
+          "bouts": 5,
+          "affected": 1,
+          "contacts": 2,
+          "include_in_glove_comparison": false
+        },
+        {
+          "date": "2023-02-04",
+          "name": "UFC Fight Night: Lewis vs Spivac",
+          "bouts": 5,
+          "affected": 0,
+          "contacts": 0,
+          "include_in_glove_comparison": true
+        },
+        {
+          "date": "2023-02-11",
+          "name": "UFC 284",
+          "bouts": 5,
+          "affected": 0,
+          "contacts": 0,
+          "include_in_glove_comparison": false
+        }
+      ]
+    },
+    {
+      "start": "2023-06-01",
+      "end": "2024-02-14",
+      "matched": {
+        "events": 28,
+        "bouts": 153,
+        "affected": 13,
+        "contacts": 16
+      },
+      "all_cards": {
+        "events": 30,
+        "bouts": 163,
+        "affected": 13,
+        "contacts": 16
+      },
+      "events": [
+        {
+          "date": "2023-06-03",
+          "name": "UFC on ESPN: Kara-France vs Albazi",
+          "bouts": 6,
+          "affected": 0,
+          "contacts": 0,
+          "include_in_glove_comparison": true
+        },
+        {
+          "date": "2023-06-10",
+          "name": "UFC 289",
+          "bouts": 5,
+          "affected": 1,
+          "contacts": 1,
+          "include_in_glove_comparison": true
+        },
+        {
+          "date": "2023-06-17",
+          "name": "UFC on ESPN: Vettori vs Cannonier",
+          "bouts": 6,
+          "affected": 0,
+          "contacts": 0,
+          "include_in_glove_comparison": true
+        },
+        {
+          "date": "2023-06-24",
+          "name": "UFC on ABC: Emmett vs Topuria",
+          "bouts": 5,
+          "affected": 1,
+          "contacts": 1,
+          "include_in_glove_comparison": true
+        },
+        {
+          "date": "2023-07-01",
+          "name": "UFC on ESPN: Strickland vs Magomedov",
+          "bouts": 6,
+          "affected": 1,
+          "contacts": 1,
+          "include_in_glove_comparison": true
+        },
+        {
+          "date": "2023-07-08",
+          "name": "UFC 290",
+          "bouts": 5,
+          "affected": 0,
+          "contacts": 0,
+          "include_in_glove_comparison": true
+        },
+        {
+          "date": "2023-07-15",
+          "name": "UFC on ESPN: Holm vs Bueno Silva",
+          "bouts": 6,
+          "affected": 0,
+          "contacts": 0,
+          "include_in_glove_comparison": true
+        },
+        {
+          "date": "2023-07-22",
+          "name": "UFC Fight Night: Aspinall vs Tybura",
+          "bouts": 6,
+          "affected": 0,
+          "contacts": 0,
+          "include_in_glove_comparison": true
+        },
+        {
+          "date": "2023-07-29",
+          "name": "UFC 291",
+          "bouts": 5,
+          "affected": 1,
+          "contacts": 1,
+          "include_in_glove_comparison": true
+        },
+        {
+          "date": "2023-08-05",
+          "name": "UFC on ESPN: Sandhagen vs Font",
+          "bouts": 6,
+          "affected": 0,
+          "contacts": 0,
+          "include_in_glove_comparison": true
+        },
+        {
+          "date": "2023-08-12",
+          "name": "UFC on ESPN: Luque vs dos Anjos",
+          "bouts": 6,
+          "affected": 0,
+          "contacts": 0,
+          "include_in_glove_comparison": true
+        },
+        {
+          "date": "2023-08-19",
+          "name": "UFC 292",
+          "bouts": 5,
+          "affected": 0,
+          "contacts": 0,
+          "include_in_glove_comparison": true
+        },
+        {
+          "date": "2023-08-26",
+          "name": "UFC Fight Night: Holloway vs The Korean Zombie",
+          "bouts": 6,
+          "affected": 0,
+          "contacts": 0,
+          "include_in_glove_comparison": true
+        },
+        {
+          "date": "2023-09-02",
+          "name": "UFC Fight Night: Gane vs Spivac",
+          "bouts": 6,
+          "affected": 1,
+          "contacts": 1,
+          "include_in_glove_comparison": true
+        },
+        {
+          "date": "2023-09-09",
+          "name": "UFC 293",
+          "bouts": 5,
+          "affected": 1,
+          "contacts": 1,
+          "include_in_glove_comparison": true
+        },
+        {
+          "date": "2023-09-16",
+          "name": "UFC Fight Night: Grasso vs Shevchenko 2",
+          "bouts": 5,
+          "affected": 0,
+          "contacts": 0,
+          "include_in_glove_comparison": true
+        },
+        {
+          "date": "2023-09-23",
+          "name": "UFC Fight Night: Fiziev vs Gamrot",
+          "bouts": 5,
+          "affected": 0,
+          "contacts": 0,
+          "include_in_glove_comparison": true
+        },
+        {
+          "date": "2023-10-07",
+          "name": "UFC Fight Night: Dawson vs Green",
+          "bouts": 5,
+          "affected": 1,
+          "contacts": 2,
+          "include_in_glove_comparison": true
+        },
+        {
+          "date": "2023-10-14",
+          "name": "UFC Fight Night: Yusuff vs Barboza",
+          "bouts": 5,
+          "affected": 0,
+          "contacts": 0,
+          "include_in_glove_comparison": true
+        },
+        {
+          "date": "2023-10-21",
+          "name": "UFC 294",
+          "bouts": 5,
+          "affected": 0,
+          "contacts": 0,
+          "include_in_glove_comparison": true
+        },
+        {
+          "date": "2023-11-04",
+          "name": "UFC Fight Night: Almeida vs Lewis",
+          "bouts": 5,
+          "affected": 1,
+          "contacts": 2,
+          "include_in_glove_comparison": true
+        },
+        {
+          "date": "2023-11-11",
+          "name": "UFC 295",
+          "bouts": 5,
+          "affected": 0,
+          "contacts": 0,
+          "include_in_glove_comparison": true
+        },
+        {
+          "date": "2023-11-18",
+          "name": "UFC Fight Night: Allen vs Craig",
+          "bouts": 6,
+          "affected": 0,
+          "contacts": 0,
+          "include_in_glove_comparison": true
+        },
+        {
+          "date": "2023-12-02",
+          "name": "UFC on ESPN: Dariush vs Tsarukyan",
+          "bouts": 6,
+          "affected": 0,
+          "contacts": 0,
+          "include_in_glove_comparison": true
+        },
+        {
+          "date": "2023-12-09",
+          "name": "UFC Fight Night: Song vs Gutierrez",
+          "bouts": 5,
+          "affected": 1,
+          "contacts": 2,
+          "include_in_glove_comparison": true
+        },
+        {
+          "date": "2023-12-16",
+          "name": "UFC 296",
+          "bouts": 5,
+          "affected": 0,
+          "contacts": 0,
+          "include_in_glove_comparison": false
+        },
+        {
+          "date": "2024-01-13",
+          "name": "UFC Fight Night: Ankalaev vs Walker 2",
+          "bouts": 5,
+          "affected": 1,
+          "contacts": 1,
+          "include_in_glove_comparison": true
+        },
+        {
+          "date": "2024-01-20",
+          "name": "UFC 297",
+          "bouts": 5,
+          "affected": 0,
+          "contacts": 0,
+          "include_in_glove_comparison": false
+        },
+        {
+          "date": "2024-02-03",
+          "name": "UFC Fight Night: Dolidze vs Imavov",
+          "bouts": 6,
+          "affected": 2,
+          "contacts": 2,
+          "include_in_glove_comparison": true
+        },
+        {
+          "date": "2024-02-10",
+          "name": "UFC Fight Night: Hermansson vs Pyfer",
+          "bouts": 6,
+          "affected": 1,
+          "contacts": 1,
+          "include_in_glove_comparison": true
+        }
+      ]
+    },
+    {
+      "start": "2024-06-01",
+      "end": "2025-02-14",
+      "matched": {
+        "events": 25,
+        "bouts": 137,
+        "affected": 15,
+        "contacts": 22
+      },
+      "all_cards": {
+        "events": 29,
+        "bouts": 157,
+        "affected": 17,
+        "contacts": 26
+      },
+      "events": [
+        {
+          "date": "2024-06-01",
+          "name": "UFC 302",
+          "bouts": 5,
+          "affected": 3,
+          "contacts": 5,
+          "include_in_glove_comparison": true
+        },
+        {
+          "date": "2024-06-08",
+          "name": "UFC on ESPN: Cannonier vs Imavov",
+          "bouts": 6,
+          "affected": 0,
+          "contacts": 0,
+          "include_in_glove_comparison": true
+        },
+        {
+          "date": "2024-06-15",
+          "name": "UFC on ESPN: Perez vs Taira",
+          "bouts": 6,
+          "affected": 1,
+          "contacts": 2,
+          "include_in_glove_comparison": true
+        },
+        {
+          "date": "2024-06-22",
+          "name": "UFC on ABC: Whittaker vs Aliskerov",
+          "bouts": 5,
+          "affected": 0,
+          "contacts": 0,
+          "include_in_glove_comparison": true
+        },
+        {
+          "date": "2024-06-29",
+          "name": "UFC 303",
+          "bouts": 5,
+          "affected": 0,
+          "contacts": 0,
+          "include_in_glove_comparison": true
+        },
+        {
+          "date": "2024-07-13",
+          "name": "UFC on ESPN: Namajunas vs Cortez",
+          "bouts": 6,
+          "affected": 0,
+          "contacts": 0,
+          "include_in_glove_comparison": true
+        },
+        {
+          "date": "2024-07-20",
+          "name": "UFC on ESPN: Lemos vs Jandiroba",
+          "bouts": 6,
+          "affected": 1,
+          "contacts": 1,
+          "include_in_glove_comparison": true
+        },
+        {
+          "date": "2024-07-27",
+          "name": "UFC 304",
+          "bouts": 5,
+          "affected": 0,
+          "contacts": 0,
+          "include_in_glove_comparison": true
+        },
+        {
+          "date": "2024-08-03",
+          "name": "UFC on ABC: Sandhagen vs Nurmagomedov",
+          "bouts": 6,
+          "affected": 0,
+          "contacts": 0,
+          "include_in_glove_comparison": true
+        },
+        {
+          "date": "2024-08-10",
+          "name": "UFC on ESPN: Tybura vs Spivac 2",
+          "bouts": 6,
+          "affected": 0,
+          "contacts": 0,
+          "include_in_glove_comparison": true
+        },
+        {
+          "date": "2024-08-17",
+          "name": "UFC 305",
+          "bouts": 5,
+          "affected": 0,
+          "contacts": 0,
+          "include_in_glove_comparison": true
+        },
+        {
+          "date": "2024-08-24",
+          "name": "UFC on ESPN: Cannonier vs Borralho",
+          "bouts": 6,
+          "affected": 1,
+          "contacts": 2,
+          "include_in_glove_comparison": true
+        },
+        {
+          "date": "2024-09-07",
+          "name": "UFC Fight Night: Burns vs Brady",
+          "bouts": 5,
+          "affected": 0,
+          "contacts": 0,
+          "include_in_glove_comparison": true
+        },
+        {
+          "date": "2024-09-14",
+          "name": "UFC 306",
+          "bouts": 5,
+          "affected": 1,
+          "contacts": 1,
+          "include_in_glove_comparison": true
+        },
+        {
+          "date": "2024-09-28",
+          "name": "UFC Fight Night: Moicano vs Saint Denis",
+          "bouts": 6,
+          "affected": 1,
+          "contacts": 2,
+          "include_in_glove_comparison": true
+        },
+        {
+          "date": "2024-10-05",
+          "name": "UFC 307",
+          "bouts": 5,
+          "affected": 0,
+          "contacts": 0,
+          "include_in_glove_comparison": true
+        },
+        {
+          "date": "2024-10-12",
+          "name": "UFC Fight Night: Royval vs Taira",
+          "bouts": 5,
+          "affected": 0,
+          "contacts": 0,
+          "include_in_glove_comparison": true
+        },
+        {
+          "date": "2024-10-19",
+          "name": "UFC Fight Night: Hernandez vs Pereira",
+          "bouts": 5,
+          "affected": 2,
+          "contacts": 3,
+          "include_in_glove_comparison": true
+        },
+        {
+          "date": "2024-10-26",
+          "name": "UFC 308",
+          "bouts": 5,
+          "affected": 0,
+          "contacts": 0,
+          "include_in_glove_comparison": true
+        },
+        {
+          "date": "2024-11-02",
+          "name": "UFC Fight Night: Moreno vs Albazi",
+          "bouts": 6,
+          "affected": 1,
+          "contacts": 1,
+          "include_in_glove_comparison": true
+        },
+        {
+          "date": "2024-11-09",
+          "name": "UFC Fight Night: Magny vs Prates",
+          "bouts": 5,
+          "affected": 0,
+          "contacts": 0,
+          "include_in_glove_comparison": true
+        },
+        {
+          "date": "2024-11-16",
+          "name": "UFC 309",
+          "bouts": 5,
+          "affected": 1,
+          "contacts": 2,
+          "include_in_glove_comparison": false
+        },
+        {
+          "date": "2024-11-23",
+          "name": "UFC Fight Night: Yan vs Figueiredo",
+          "bouts": 6,
+          "affected": 0,
+          "contacts": 0,
+          "include_in_glove_comparison": true
+        },
+        {
+          "date": "2024-12-07",
+          "name": "UFC 310",
+          "bouts": 5,
+          "affected": 0,
+          "contacts": 0,
+          "include_in_glove_comparison": false
+        },
+        {
+          "date": "2024-12-14",
+          "name": "UFC on ESPN: Covington vs Buckley",
+          "bouts": 6,
+          "affected": 1,
+          "contacts": 1,
+          "include_in_glove_comparison": true
+        },
+        {
+          "date": "2025-01-11",
+          "name": "Dern vs Ribas 2",
+          "bouts": 6,
+          "affected": 1,
+          "contacts": 1,
+          "include_in_glove_comparison": true
+        },
+        {
+          "date": "2025-01-18",
+          "name": "UFC 311: Makhachev vs Moicano",
+          "bouts": 5,
+          "affected": 1,
+          "contacts": 2,
+          "include_in_glove_comparison": false
+        },
+        {
+          "date": "2025-02-01",
+          "name": "Adesanya vs Imavov",
+          "bouts": 5,
+          "affected": 2,
+          "contacts": 3,
+          "include_in_glove_comparison": true
+        },
+        {
+          "date": "2025-02-08",
+          "name": "UFC 312: Du Plessis vs Strickland 2",
+          "bouts": 5,
+          "affected": 0,
+          "contacts": 0,
+          "include_in_glove_comparison": false
+        }
+      ]
+    },
+    {
+      "start": "2025-06-01",
+      "end": "2026-02-14",
+      "matched": {
+        "events": 24,
+        "bouts": 132,
+        "affected": 13,
+        "contacts": 16
+      },
+      "all_cards": {
+        "events": 27,
+        "bouts": 147,
+        "affected": 17,
+        "contacts": 21
+      },
+      "events": [
+        {
+          "date": "2025-06-07",
+          "name": "UFC 316: Dvalishvili vs O'Malley 2",
+          "bouts": 5,
+          "affected": 0,
+          "contacts": 0,
+          "include_in_glove_comparison": true
+        },
+        {
+          "date": "2025-06-14",
+          "name": "Usman vs Buckley",
+          "bouts": 6,
+          "affected": 2,
+          "contacts": 3,
+          "include_in_glove_comparison": true
+        },
+        {
+          "date": "2025-06-21",
+          "name": "Hill vs Rountree Jr.",
+          "bouts": 6,
+          "affected": 0,
+          "contacts": 0,
+          "include_in_glove_comparison": true
+        },
+        {
+          "date": "2025-06-28",
+          "name": "UFC 317: Topuria vs Oliveira",
+          "bouts": 5,
+          "affected": 0,
+          "contacts": 0,
+          "include_in_glove_comparison": true
+        },
+        {
+          "date": "2025-07-12",
+          "name": "Lewis vs Teixeira",
+          "bouts": 6,
+          "affected": 0,
+          "contacts": 0,
+          "include_in_glove_comparison": true
+        },
+        {
+          "date": "2025-07-19",
+          "name": "UFC 318: Holloway vs Poirier 3",
+          "bouts": 5,
+          "affected": 1,
+          "contacts": 2,
+          "include_in_glove_comparison": true
+        },
+        {
+          "date": "2025-07-26",
+          "name": "Whittaker vs De Ridder",
+          "bouts": 5,
+          "affected": 0,
+          "contacts": 0,
+          "include_in_glove_comparison": true
+        },
+        {
+          "date": "2025-08-02",
+          "name": "Taira vs Park",
+          "bouts": 6,
+          "affected": 0,
+          "contacts": 0,
+          "include_in_glove_comparison": true
+        },
+        {
+          "date": "2025-08-09",
+          "name": "Dolidze vs Hernandez",
+          "bouts": 6,
+          "affected": 1,
+          "contacts": 1,
+          "include_in_glove_comparison": true
+        },
+        {
+          "date": "2025-08-16",
+          "name": "UFC 319: Du Plessis vs Chimaev",
+          "bouts": 5,
+          "affected": 0,
+          "contacts": 0,
+          "include_in_glove_comparison": true
+        },
+        {
+          "date": "2025-08-23",
+          "name": "UFC Fight Night: Walker vs Zhang",
+          "bouts": 5,
+          "affected": 1,
+          "contacts": 1,
+          "include_in_glove_comparison": true
+        },
+        {
+          "date": "2025-09-06",
+          "name": "UFC Fight Night: Imavov vs Borralho",
+          "bouts": 6,
+          "affected": 2,
+          "contacts": 3,
+          "include_in_glove_comparison": true
+        },
+        {
+          "date": "2025-09-13",
+          "name": "UFC Fight Night: Lopes vs Silva",
+          "bouts": 6,
+          "affected": 1,
+          "contacts": 1,
+          "include_in_glove_comparison": true
+        },
+        {
+          "date": "2025-09-27",
+          "name": "UFC Fight Night: Ulberg vs Reyes",
+          "bouts": 5,
+          "affected": 0,
+          "contacts": 0,
+          "include_in_glove_comparison": true
+        },
+        {
+          "date": "2025-10-04",
+          "name": "UFC 320: Ankalaev vs Pereira 2",
+          "bouts": 5,
+          "affected": 0,
+          "contacts": 0,
+          "include_in_glove_comparison": true
+        },
+        {
+          "date": "2025-10-11",
+          "name": "UFC Fight Night: Oliveira vs Gamrot",
+          "bouts": 5,
+          "affected": 0,
+          "contacts": 0,
+          "include_in_glove_comparison": true
+        },
+        {
+          "date": "2025-10-18",
+          "name": "UFC Fight Night: De Ridder vs Allen",
+          "bouts": 6,
+          "affected": 0,
+          "contacts": 0,
+          "include_in_glove_comparison": true
+        },
+        {
+          "date": "2025-10-25",
+          "name": "UFC 321: Aspinall vs Gane",
+          "bouts": 5,
+          "affected": 1,
+          "contacts": 1,
+          "include_in_glove_comparison": true
+        },
+        {
+          "date": "2025-11-01",
+          "name": "UFC Fight Night: Garcia vs Onama",
+          "bouts": 6,
+          "affected": 1,
+          "contacts": 1,
+          "include_in_glove_comparison": true
+        },
+        {
+          "date": "2025-11-08",
+          "name": "UFC Fight Night: Bonfim vs Brown",
+          "bouts": 5,
+          "affected": 1,
+          "contacts": 1,
+          "include_in_glove_comparison": true
+        },
+        {
+          "date": "2025-11-15",
+          "name": "UFC 322: Della Maddalena vs Makhachev",
+          "bouts": 5,
+          "affected": 0,
+          "contacts": 0,
+          "include_in_glove_comparison": true
+        },
+        {
+          "date": "2025-11-22",
+          "name": "UFC Fight Night: Tsarukyan vs Hooker",
+          "bouts": 6,
+          "affected": 1,
+          "contacts": 1,
+          "include_in_glove_comparison": true
+        },
+        {
+          "date": "2025-12-06",
+          "name": "UFC 323: Dvalishvili vs Yan 2",
+          "bouts": 5,
+          "affected": 2,
+          "contacts": 2,
+          "include_in_glove_comparison": false
+        },
+        {
+          "date": "2025-12-13",
+          "name": "UFC Fight Night: Royval vs Kape",
+          "bouts": 6,
+          "affected": 1,
+          "contacts": 1,
+          "include_in_glove_comparison": true
+        },
+        {
+          "date": "2026-01-24",
+          "name": "UFC 324: Gaethje vs Pimblett",
+          "bouts": 5,
+          "affected": 2,
+          "contacts": 3,
+          "include_in_glove_comparison": false
+        },
+        {
+          "date": "2026-01-31",
+          "name": "UFC 325: Volkanovski vs Lopes 2",
+          "bouts": 5,
+          "affected": 0,
+          "contacts": 0,
+          "include_in_glove_comparison": false
+        },
+        {
+          "date": "2026-02-07",
+          "name": "Bautista vs Oliveira",
+          "bouts": 6,
+          "affected": 0,
+          "contacts": 0,
+          "include_in_glove_comparison": true
+        }
+      ]
+    }
+  ],
+  "rate_difference": {
+    "unit": "reported contacts per 100 bouts, 2024–25 minus the four pooled comparison periods",
+    "estimate": 5.005762581636573,
+    "interval_95": [
+      -3.82798609388813,
+      15.401591883929465
+    ],
+    "method": "Percentile bootstrap of whole events within each of the five matched periods. 25,000 repeats (Python random.Random(302).choices, chronological event order). Assumes independence between events; does not account for reporting changes or fighters appearing at multiple events."
+  }
+}

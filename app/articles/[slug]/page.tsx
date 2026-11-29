@@ -3,6 +3,13 @@ import { notFound } from 'next/navigation';
 import Article from '../../../components/article/Article';
 import { codeThemes } from '../../../utils/codeThemes';
 import BrainrotLineChart from '../../../components/charts/BrainrotLineChart';
+import {
+  AnnualEyePokesChart,
+  DeductionChart,
+  ExpectedWinsChart,
+  FighterComparisonChart,
+  GloveComparisonChart,
+} from '../../../components/charts/EyePokeCharts';
 import StructuredData from '../../../components/seo/StructuredData';
 import rehypeAutolinkHeadings from 'rehype-autolink-headings';
 import rehypeSlug from 'rehype-slug';
@@ -41,6 +48,11 @@ const components = {
     />
   ),
   BrainrotLineChart: BrainrotLineChart,
+  AnnualEyePokesChart,
+  DeductionChart,
+  ExpectedWinsChart,
+  FighterComparisonChart,
+  GloveComparisonChart,
 };
 
 const buildNavItem = (post: PostMeta | null) => {
