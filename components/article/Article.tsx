@@ -3,6 +3,7 @@ import { formatDate } from '../../utils/dateUtils';
 import type { BreadcrumbItem } from '../../utils/seo';
 import BreadcrumbTrail from '../seo/BreadcrumbTrail';
 import ArticleNavigation, { type ArticleNavItem } from './ArticleNavigation';
+import PangramBadge from './PangramBadge';
 
 type ArticleProps = {
   frontMatter: ArticleData & { slug: string };
@@ -42,10 +43,13 @@ const Article = ({
         {/* Main Content */}
         <article className="prose dark:prose-invert w-full min-w-0 max-w-full text-sm sm:max-w-[65ch] sm:text-base md:prose-lg md:max-w-[75ch] lg:prose-xl lg:max-w-none">
           <header className="mb-10 border-b border-accent-subtle pb-8 not-prose">
-            <BreadcrumbTrail items={breadcrumbs} />
-            <h1 className="text-4xl md:text-5xl font-light tracking-tight text-primary leading-tight">
-              {frontMatter.title}
-            </h1>
+            <div className="grid grid-cols-[minmax(0,1fr)_auto] items-center gap-y-4 [&>nav]:mb-0 sm:[&>nav]:col-span-full">
+              <BreadcrumbTrail items={breadcrumbs} />
+              <h1 className="col-span-full row-start-2 min-w-0 wrap-anywhere text-4xl sm:col-span-1 md:text-5xl font-light tracking-tight text-primary leading-tight">
+                {frontMatter.title}
+              </h1>
+              {frontMatter.pangramHumanPercent === 100 && <PangramBadge />}
+            </div>
             {frontMatter.description && (
               <p className="mt-4 w-full max-w-full text-base text-secondary leading-relaxed md:max-w-3xl md:text-lg">
                 {frontMatter.description}
