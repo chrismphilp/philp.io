@@ -4,8 +4,11 @@ import { useEffect, useId, useRef, useState } from 'react';
 import ExportedImage from 'next-image-export-optimizer';
 import styles from './PangramBadge.module.css';
 
-export default function PangramBadge({ shortText }: { shortText?: boolean }) {
+type PangramBadgeProps = { wordCount: number; historyUrl?: string };
+
+export default function PangramBadge({ wordCount, historyUrl }: PangramBadgeProps) {
   const badge = useRef<HTMLSpanElement>(null);
+  const touchOnFox = useRef(false);
   const tooltipId = useId();
   const [open, setOpen] = useState(false);
 
@@ -29,10 +32,34 @@ export default function PangramBadge({ shortText }: { shortText?: boolean }) {
     };
   }, [open]);
 
+  const triggerProps = {
+    className: styles.trigger,
+    'aria-describedby': tooltipId,
+    'aria-expanded': open,
+  };
+  const contents = (
+    <>
+      <ExportedImage
+        src="/blog/images/pangram.svg"
+        alt=""
+        width={16}
+        height={16}
+        placeholder="empty"
+      />
+      <span id={tooltipId} role="tooltip" hidden={!open} className={styles.tooltip}>
+        {wordCount < 150 ? '100% likely human - short text' : '100% human written'}
+      </span>
+    </>
+  );
+
   return (
     <span
       ref={badge}
       className={styles.badge}
+      onFocus={(event) => {
+        if (event.target.matches(':focus-visible')) setOpen(true);
+      }}
+      onBlur={() => setOpen(false)}
       onPointerEnter={(event) => {
         if (event.pointerType !== 'touch') setOpen(true);
       }}
@@ -45,29 +72,39 @@ export default function PangramBadge({ shortText }: { shortText?: boolean }) {
         }
       }}
     >
-      <button
-        type="button"
-        className={styles.trigger}
-        aria-label="Pangram rating"
-        aria-describedby={tooltipId}
-        aria-expanded={open}
-        onFocus={(event) => {
-          if (event.currentTarget.matches(':focus-visible')) setOpen(true);
-        }}
-        onBlur={() => setOpen(false)}
-        onClick={() => setOpen((visible) => !visible)}
-      >
-        <ExportedImage
-          src="/blog/images/pangram.svg"
-          alt=""
-          width={16}
-          height={16}
-          placeholder="empty"
-        />
-      </button>
-      <span id={tooltipId} role="tooltip" hidden={!open} className={styles.tooltip}>
-        {shortText ? '100% likely human - short text' : '100% human written'}
-      </span>
+      {historyUrl ? (
+        <a
+          {...triggerProps}
+          href={historyUrl}
+          target="_blank"
+          rel="noopener noreferrer"
+          aria-label="View Pangram report"
+          onPointerDown={(event) => {
+            // On touch, the fox toggles the label and tapping that label opens the report.
+            touchOnFox.current =
+              event.pointerType === 'touch' &&
+              !(event.target instanceof Element && event.target.closest('[role="tooltip"]'));
+          }}
+          onClick={(event) => {
+            if (touchOnFox.current && event.detail > 0) {
+              event.preventDefault();
+              setOpen((visible) => !visible);
+            }
+            touchOnFox.current = false;
+          }}
+        >
+          {contents}
+        </a>
+      ) : (
+        <button
+          {...triggerProps}
+          type="button"
+          aria-label="Pangram rating"
+          onClick={() => setOpen((visible) => !visible)}
+        >
+          {contents}
+        </button>
+      )}
     </span>
   );
 }

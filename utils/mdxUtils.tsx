@@ -1,9 +1,11 @@
+import { createHash } from 'node:crypto';
 import fs from 'fs';
 import path from 'path';
 import matter from 'gray-matter';
 import readingTime from 'reading-time';
 import { z } from 'zod';
 import { ArticleData, ArticleType } from '../components/types';
+import { articleWordCount } from './articleWordCount';
 
 // ARTICLES_PATH is useful when you want to get the path to a specific file
 export const ARTICLES_PATH = path.join(process.cwd(), 'articles');
@@ -27,6 +29,11 @@ export type PostData = PostMeta & {
 
 export const postSlugFromPath = (filePath: string) => filePath.replace(/\.mdx?$/, '');
 
+// Retain confirmed checks without public links only while their article bodies match.
+const verifiedWithoutReport: Record<string, string> = {
+  'ufc-eye-pokes.mdx': '870284572491acfa6dd8726053f9042efa05ac85ba2da14a98567808302fe16c',
+};
+
 const FrontmatterSchema = z.object({
   title: z.string(),
   description: z
@@ -36,8 +43,13 @@ const FrontmatterSchema = z.object({
   date: z.string(),
   category: z.nativeEnum(ArticleType),
   draft: z.boolean().optional().default(false),
-  pangramHumanPercent: z.number().min(0).max(100).optional(),
-  pangramShortText: z.boolean().optional(),
+  pangramHistoryUrl: z
+    .url()
+    .regex(
+      /^https:\/\/(?:www\.)?pangram\.com\/history\/[\w-]+\/?(?:[?#].*)?$/i,
+      'Expected a Pangram history report',
+    )
+    .optional(),
 });
 
 const buildPostData = (filePath: string): PostData => {
@@ -45,13 +57,20 @@ const buildPostData = (filePath: string): PostData => {
   const source = fs.readFileSync(fullPath);
   const { content, data } = matter(source);
   const validatedData = FrontmatterSchema.parse(data);
+  const verifiedBodyHash = verifiedWithoutReport[filePath];
+  const pangramVerified = Boolean(
+    validatedData.pangramHistoryUrl ||
+    (verifiedBodyHash &&
+      createHash('sha256').update(content.trim()).digest('hex') === verifiedBodyHash),
+  );
 
   return {
     content,
     data: {
       ...validatedData,
+      pangramVerified,
       lastModified: new Date(validatedData.date).toISOString(),
-      wordCount: content.split(/\s+/g).length,
+      wordCount: articleWordCount(content),
       readingTime: readingTime(content).text,
     } as ArticleData,
     filePath,

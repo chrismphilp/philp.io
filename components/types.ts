@@ -7,8 +7,8 @@ export type ArticleData = {
   wordCount: number;
   readingTime: string;
   draft: boolean;
-  pangramHumanPercent?: number;
-  pangramShortText?: boolean;
+  pangramVerified: boolean;
+  pangramHistoryUrl?: string;
 };
 
 export enum ArticleType {

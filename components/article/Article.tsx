@@ -48,8 +48,11 @@ const Article = ({
               <h1 className="col-span-full row-start-2 min-w-0 wrap-anywhere text-4xl sm:col-span-1 md:text-5xl font-light tracking-tight text-primary leading-tight">
                 {frontMatter.title}
               </h1>
-              {frontMatter.pangramHumanPercent === 100 && (
-                <PangramBadge shortText={frontMatter.pangramShortText} />
+              {frontMatter.pangramVerified && (
+                <PangramBadge
+                  wordCount={frontMatter.wordCount}
+                  historyUrl={frontMatter.pangramHistoryUrl}
+                />
               )}
             </div>
             {frontMatter.description && (
