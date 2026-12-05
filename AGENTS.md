@@ -1,3 +1,10 @@
 # Article publishing
 
-Before publishing an article or revising its published prose, follow the [Pangram check in skills.md](skills.md#pangram-check-before-publishing).
+## Pangram check before publishing
+
+Check the final text whenever a new article or a revision to published prose goes live. This applies to files in `articles/` with `draft: false` or with the `draft` field omitted. For `draft: true`, run the check when the draft is ready to publish.
+
+1. Use a Pangram report for the exact final text, or run a new check through the signed-in dashboard in Chrome or the Pangram MCP. Submit the reader-visible article body, including headings, link text and captions. Strip frontmatter, MDX markup and site navigation. [Pangram dashboard](https://www.pangram.com/dashboard) · [Pangram MCP](https://mcp.pangram.com/mcp)
+2. Read the overall document verdict and the **Human** percentage. Pangram counts AI-assisted text separately. Record the reported human percentage as a number in `pangramHumanPercent` in the article’s frontmatter.
+3. If Pangram reports `100` and qualifies the result because the text is short, set `pangramShortText: true`. The fox tooltip reads `100% likely human - short text`. Omit the flag for a full `Human Written` verdict. Scores below `100` leave the fox hidden. [Short-text example](articles/using-pangram.mdx)
+4. If one route fails, try the other. If a score is still unavailable, clear any stale badge fields and report the outstanding check before publishing.
