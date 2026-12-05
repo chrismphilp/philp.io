@@ -4,7 +4,7 @@ import { useEffect, useId, useRef, useState } from 'react';
 import ExportedImage from 'next-image-export-optimizer';
 import styles from './PangramBadge.module.css';
 
-export default function PangramBadge() {
+export default function PangramBadge({ shortTextVerdict }: { shortTextVerdict?: string }) {
   const badge = useRef<HTMLSpanElement>(null);
   const tooltipId = useId();
   const [open, setOpen] = useState(false);
@@ -66,7 +66,15 @@ export default function PangramBadge() {
         />
       </button>
       <span id={tooltipId} role="tooltip" hidden={!open} className={styles.tooltip}>
-        100% human written
+        {shortTextVerdict ? (
+          <>
+            100% human · short text
+            <br />
+            {shortTextVerdict}
+          </>
+        ) : (
+          '100% human written'
+        )}
       </span>
     </span>
   );
