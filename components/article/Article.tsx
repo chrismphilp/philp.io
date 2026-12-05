@@ -49,7 +49,7 @@ const Article = ({
                 {frontMatter.title}
               </h1>
               {frontMatter.pangramHumanPercent === 100 && (
-                <PangramBadge shortTextVerdict={frontMatter.pangramShortTextVerdict} />
+                <PangramBadge shortText={frontMatter.pangramShortText} />
               )}
             </div>
             {frontMatter.description && (

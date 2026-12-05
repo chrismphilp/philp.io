@@ -37,7 +37,7 @@ const FrontmatterSchema = z.object({
   category: z.nativeEnum(ArticleType),
   draft: z.boolean().optional().default(false),
   pangramHumanPercent: z.number().min(0).max(100).optional(),
-  pangramShortTextVerdict: z.string().trim().min(1).optional(),
+  pangramShortText: z.boolean().optional(),
 });
 
 const buildPostData = (filePath: string): PostData => {

@@ -8,7 +8,7 @@ export type ArticleData = {
   readingTime: string;
   draft: boolean;
   pangramHumanPercent?: number;
-  pangramShortTextVerdict?: string;
+  pangramShortText?: boolean;
 };
 
 export enum ArticleType {
