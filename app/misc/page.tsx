@@ -38,8 +38,6 @@ export default function Misc() {
         })}
       />
 
-      <div className="absolute left-0 top-0 w-1/4 h-px bg-accent opacity-40"></div>
-
       <header className="mb-12 pt-6 md:pt-10 max-w-3xl">
         <BreadcrumbTrail items={miscBreadcrumbs} />
         <h1 className="text-4xl md:text-5xl font-light tracking-tight text-primary leading-tight">
