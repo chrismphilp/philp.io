@@ -1,5 +1,5 @@
 import type { Metadata } from 'next';
-import { ArticleType } from '../components/types';
+import { type ArticleData, ArticleType } from '../components/types';
 import type { PostMeta } from './mdxUtils';
 
 export const siteConfig = {
@@ -30,6 +30,7 @@ type MetadataOptions = {
   modifiedTime?: string;
   section?: string;
   tags?: string[];
+  socialImage?: ArticleData['socialImage'];
 };
 
 const maxPreviewRobots = {
@@ -69,6 +70,7 @@ export const buildMetadata = ({
   modifiedTime,
   section,
   tags,
+  socialImage,
 }: MetadataOptions): Metadata => {
   const resolvedTitle = absoluteTitle ?? title ?? siteConfig.siteName;
 
@@ -87,12 +89,7 @@ export const buildMetadata = ({
       siteName: siteConfig.siteName,
       locale: siteConfig.locale,
       type,
-      images: [
-        {
-          url: siteConfig.socialImage,
-          alt: resolvedTitle,
-        },
-      ],
+      images: [socialImage ?? { url: siteConfig.socialImage, alt: resolvedTitle }],
       ...(type === 'article'
         ? {
             authors: [siteConfig.author],
@@ -120,7 +117,7 @@ export const buildMetadata = ({
       card: 'summary_large_image',
       title: resolvedTitle,
       description,
-      images: [siteConfig.socialImage],
+      images: [socialImage ?? siteConfig.socialImage],
     },
   };
 };
@@ -256,7 +253,7 @@ export const buildArticleSchema = ({
   datePublished: new Date(post.data.date).toISOString(),
   description: post.data.description,
   headline: post.data.title,
-  image: buildAbsoluteUrl(siteConfig.socialImage),
+  image: buildAbsoluteUrl(post.data.socialImage?.url ?? siteConfig.socialImage),
   inLanguage: 'en-GB',
   isAccessibleForFree: true,
   mainEntityOfPage: buildAbsoluteUrl(`/articles/${slug}`),

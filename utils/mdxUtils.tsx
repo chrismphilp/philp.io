@@ -43,6 +43,14 @@ const FrontmatterSchema = z.object({
   date: z.string(),
   category: z.nativeEnum(ArticleType),
   draft: z.boolean().optional().default(false),
+  socialImage: z
+    .object({
+      url: z.string().min(1),
+      alt: z.string().min(1),
+      width: z.int().positive(),
+      height: z.int().positive(),
+    })
+    .optional(),
   pangramHistoryUrl: z
     .url()
     .regex(
