@@ -9,10 +9,10 @@ export const siteConfig = {
   locale: 'en_GB',
   siteName: 'Christopher Philp',
   socialImage: {
-    url: '/articles/images/california-utah-nevada/share/sitting-above-the-grand-canyon.jpg',
+    url: '/articles/images/california-utah-nevada/share/sitting-above-the-grand-canyon.jpg?v=2',
     alt: 'Christopher Philp sitting on a red ridge overlooking the Grand Canyon',
     width: 1200,
-    height: 630,
+    height: 1600,
   },
   url: 'https://philp.io',
   githubUrl: 'https://github.com/chrismphilp',
