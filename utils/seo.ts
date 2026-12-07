@@ -1,5 +1,5 @@
 import type { Metadata } from 'next';
-import { type ArticleData, ArticleType } from '../components/types';
+import { ArticleType } from '../components/types';
 import type { PostMeta } from './mdxUtils';
 
 export const siteConfig = {
@@ -8,7 +8,12 @@ export const siteConfig = {
     'Essays and articles by Christopher Philp on software, science, ethics, language, books, and everyday life.',
   locale: 'en_GB',
   siteName: 'Christopher Philp',
-  socialImage: '/blog/images/me.png',
+  socialImage: {
+    url: '/articles/images/california-utah-nevada/share/sitting-above-the-grand-canyon.jpg',
+    alt: 'Christopher Philp sitting on a red ridge overlooking the Grand Canyon',
+    width: 1200,
+    height: 630,
+  },
   url: 'https://philp.io',
   githubUrl: 'https://github.com/chrismphilp',
   googleSiteVerification: process.env.GOOGLE_SITE_VERIFICATION,
@@ -30,7 +35,6 @@ type MetadataOptions = {
   modifiedTime?: string;
   section?: string;
   tags?: string[];
-  socialImage?: ArticleData['socialImage'];
 };
 
 const maxPreviewRobots = {
@@ -70,9 +74,9 @@ export const buildMetadata = ({
   modifiedTime,
   section,
   tags,
-  socialImage,
 }: MetadataOptions): Metadata => {
   const resolvedTitle = absoluteTitle ?? title ?? siteConfig.siteName;
+  const socialDescription = description || siteConfig.description;
 
   return {
     title: absoluteTitle ? { absolute: absoluteTitle } : title,
@@ -84,12 +88,12 @@ export const buildMetadata = ({
     category: section,
     openGraph: {
       title: resolvedTitle,
-      description,
+      description: socialDescription,
       url: pathname,
       siteName: siteConfig.siteName,
       locale: siteConfig.locale,
       type,
-      images: [socialImage ?? { url: siteConfig.socialImage, alt: resolvedTitle }],
+      images: [siteConfig.socialImage],
       ...(type === 'article'
         ? {
             authors: [siteConfig.author],
@@ -116,8 +120,8 @@ export const buildMetadata = ({
     twitter: {
       card: 'summary_large_image',
       title: resolvedTitle,
-      description,
-      images: [socialImage ?? siteConfig.socialImage],
+      description: socialDescription,
+      images: [siteConfig.socialImage],
     },
   };
 };
@@ -253,7 +257,7 @@ export const buildArticleSchema = ({
   datePublished: new Date(post.data.date).toISOString(),
   description: post.data.description,
   headline: post.data.title,
-  image: buildAbsoluteUrl(post.data.socialImage?.url ?? siteConfig.socialImage),
+  image: buildAbsoluteUrl(siteConfig.socialImage.url),
   inLanguage: 'en-GB',
   isAccessibleForFree: true,
   mainEntityOfPage: buildAbsoluteUrl(`/articles/${slug}`),

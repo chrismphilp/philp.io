@@ -40,12 +40,7 @@ export const metadata: Metadata = {
     siteName: siteConfig.siteName,
     locale: siteConfig.locale,
     type: 'website',
-    images: [
-      {
-        url: siteConfig.socialImage,
-        alt: siteConfig.siteName,
-      },
-    ],
+    images: [siteConfig.socialImage],
   },
   robots: {
     follow: true,

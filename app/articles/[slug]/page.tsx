@@ -94,7 +94,6 @@ export async function generateMetadata(props: { params: Promise<{ slug: string }
     publishedTime: new Date(post.data.date).toISOString(),
     modifiedTime: post.data.lastModified,
     section: post.data.category,
-    socialImage: post.data.socialImage,
   });
 }
 

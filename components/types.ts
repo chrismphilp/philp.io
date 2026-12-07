@@ -7,12 +7,6 @@ export type ArticleData = {
   wordCount: number;
   readingTime: string;
   draft: boolean;
-  socialImage?: {
-    url: string;
-    alt: string;
-    width: number;
-    height: number;
-  };
   pangramVerified: boolean;
   pangramHistoryUrl?: string;
 };
