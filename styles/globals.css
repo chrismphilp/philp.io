@@ -4,7 +4,6 @@
 @source "../app/**/*.{ts,tsx}";
 @source "../components/**/*.{ts,tsx}";
 @source "../pages/**/*.{ts,tsx}";
-@source "../articles/california-utah-nevada.mdx";
 
 @config "../tailwind.config.js";
 
