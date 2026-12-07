@@ -52,16 +52,17 @@ const maxPreviewRobots = {
 export const buildAbsoluteUrl = (pathname = '/') =>
   new URL(pathname, siteConfig.url).toString();
 
-export const getCategoryCollection = (category: ArticleType) =>
-  category === ArticleType.TECHNOLOGY
-    ? {
-        pathname: '/tech',
-        title: 'Tech',
-      }
-    : {
-        pathname: '/misc',
-        title: 'Misc',
-      };
+export const articleCollections = {
+  tech: { pathname: '/tech', title: 'Tech' },
+  photography: { pathname: '/photography', title: 'Photography' },
+  misc: { pathname: '/misc', title: 'Misc' },
+};
+
+export const getCategoryCollection = (category: ArticleType) => {
+  if (category === ArticleType.TECHNOLOGY) return articleCollections.tech;
+  if (category === ArticleType.PHOTOGRAPHY) return articleCollections.photography;
+  return articleCollections.misc;
+};
 
 export const buildMetadata = ({
   title,

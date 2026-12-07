@@ -1,15 +1,16 @@
 import type { MetadataRoute } from 'next';
-import { ArticleType } from '../components/types';
 import { getPosts, sortPostsByDateDescending } from '../utils/mdxUtils';
-import { buildAbsoluteUrl, siteConfig } from '../utils/seo';
+import {
+  articleCollections,
+  buildAbsoluteUrl,
+  getCategoryCollection,
+  siteConfig,
+} from '../utils/seo';
 
 export const dynamic = 'force-static';
 
 const markdownImagePattern = /!\[[^\]]*]\(([^)\s]+)(?:\s+["'][^"']*["'])?\)/g;
 const htmlImagePattern = /<img[^>]+src=["']([^"']+)["'][^>]*>/g;
-
-const getMostRecentLastModified = <T extends { data: { lastModified: string } }>(posts: T[]) =>
-  posts[0]?.data.lastModified;
 
 const extractImageUrls = (content: string) => {
   const imageUrls = new Set<string>();
@@ -41,31 +42,24 @@ export default function sitemap(): MetadataRoute.Sitemap {
   const publishedPosts = sortPostsByDateDescending(
     getPosts().filter((post) => !post.data.draft),
   );
-  const techPosts = publishedPosts.filter((post) => post.data.category === ArticleType.TECHNOLOGY);
-  const miscPosts = publishedPosts.filter((post) => post.data.category !== ArticleType.TECHNOLOGY);
 
   return [
     {
       url: buildAbsoluteUrl('/'),
-      lastModified: getMostRecentLastModified(publishedPosts),
+      lastModified: publishedPosts[0]?.data.lastModified,
       changeFrequency: 'daily',
       images: [buildAbsoluteUrl(siteConfig.socialImage.url)],
       priority: 1,
     },
-    {
-      url: buildAbsoluteUrl('/tech'),
-      lastModified: getMostRecentLastModified(techPosts),
-      changeFrequency: 'weekly',
+    ...Object.values(articleCollections).map(({ pathname }) => ({
+      url: buildAbsoluteUrl(pathname),
+      lastModified: publishedPosts.find(
+        (post) => getCategoryCollection(post.data.category).pathname === pathname,
+      )?.data.lastModified,
+      changeFrequency: 'weekly' as const,
       images: [buildAbsoluteUrl(siteConfig.socialImage.url)],
       priority: 0.8,
-    },
-    {
-      url: buildAbsoluteUrl('/misc'),
-      lastModified: getMostRecentLastModified(miscPosts),
-      changeFrequency: 'weekly',
-      images: [buildAbsoluteUrl(siteConfig.socialImage.url)],
-      priority: 0.8,
-    },
+    })),
     ...publishedPosts.map((post) => {
       const images = extractImageUrls(post.content);
 

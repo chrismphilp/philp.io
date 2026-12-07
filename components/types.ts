@@ -13,6 +13,7 @@ export type ArticleData = {
 
 export enum ArticleType {
   TECHNOLOGY = 'Technology',
+  PHOTOGRAPHY = 'Photography',
   SCIENCE = 'Science',
   ETHICS = 'Ethics',
   LANGUAGE = 'Language',
