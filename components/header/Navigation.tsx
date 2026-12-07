@@ -14,7 +14,7 @@ const Navigation = () => (
         href={pathname}
         className="py-1 hover:text-accent-highlight underline-effect"
       >
-        {title}
+        {pathname === articleCollections.photography.pathname ? 'Photos' : title}
       </Link>
     ))}
   </nav>
