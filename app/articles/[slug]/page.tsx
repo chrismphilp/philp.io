@@ -1,4 +1,5 @@
 import { MDXRemote } from 'next-mdx-remote/rsc';
+import type { Root } from 'mdast';
 import { notFound } from 'next/navigation';
 import Article from '../../../components/article/Article';
 import { codeThemes } from '../../../utils/codeThemes';
@@ -38,8 +39,8 @@ const components = {
       {...(props as unknown as React.ComponentProps<typeof ExportedImage>)}
       src={(props.src as string) || ''}
       alt={props.alt || ''}
-      priority={props.loading === 'eager'}
-      placeholder="blur"
+      // Blur placeholders fetch a separate thumbnail even for offscreen photos.
+      placeholder="empty"
       loading={props.loading ?? 'lazy'}
       role="img"
       // Match gutters and column caps; sizes uses the initial 16px font size,
@@ -53,6 +54,22 @@ const components = {
   ExpectedWinsChart,
   FighterComparisonChart,
   GloveComparisonChart,
+};
+
+// A first image after several paragraphs can be well below the fold.
+const remarkLeadImage = () => (tree: Root) => {
+  const first = tree.children[0];
+  if (first?.type !== 'paragraph') return;
+
+  const image = first.children[0];
+  if (image?.type !== 'image') return;
+
+  image.data ??= {};
+  image.data.hProperties = {
+    ...image.data.hProperties,
+    loading: 'eager',
+    fetchPriority: 'high',
+  };
 };
 
 const buildNavItem = (post: PostMeta | null) => {
@@ -127,8 +144,7 @@ export default async function ArticlePage(props: { params: Promise<{ slug: strin
           components={components}
           options={{
             mdxOptions: {
-              // eslint-disable-next-line @typescript-eslint/no-explicit-any
-              remarkPlugins: [remarkGfm] as any,
+              remarkPlugins: [remarkGfm, remarkLeadImage],
               rehypePlugins: [
                 rehypeSlug,
                 [
