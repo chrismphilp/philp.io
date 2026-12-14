@@ -1,4 +1,4 @@
-import { getPublishedPostMetadata, sortPostsByDateDescending } from '../../utils/mdxUtils';
+import { getPublishedPostMetadata } from '../../utils/mdxUtils';
 import {
   buildBreadcrumbSchema,
   buildCollectionBreadcrumbs,
@@ -18,10 +18,8 @@ type Props = {
 export default function ArticleCollection({ collection, description, introduction }: Props) {
   const { title, pathname } = collection;
   const breadcrumbs = buildCollectionBreadcrumbs(title, pathname);
-  const posts = sortPostsByDateDescending(
-    getPublishedPostMetadata().filter(
-      (post) => getCategoryCollection(post.data.category).pathname === pathname,
-    ),
+  const posts = getPublishedPostMetadata().filter(
+    (post) => getCategoryCollection(post.data.category).pathname === pathname,
   );
 
   return (

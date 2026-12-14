@@ -26,8 +26,11 @@ const Article = ({
         {/* LHS Metadata Column */}
         <aside className="hidden lg:sticky lg:top-24 lg:mb-0 lg:block lg:w-40 lg:flex-shrink-0">
           <div className="border-r-[1.5px] border-accent-subtle/60 py-1 pr-6 text-right">
-            <time className="block text-sm text-secondary font-light tracking-[0.2em] uppercase">
-              {formatDate(frontMatter.date)}
+            <time
+              dateTime={frontMatter.published}
+              className="block text-sm text-secondary font-light tracking-[0.2em] uppercase"
+            >
+              {formatDate(frontMatter.published)}
             </time>
             {frontMatter.category && (
               <span className="mt-2 block text-[10px] font-medium tracking-widest text-secondary uppercase">
@@ -35,7 +38,7 @@ const Article = ({
               </span>
             )}
             <span className="mt-4 block text-xs tracking-widest text-secondary uppercase">
-              {frontMatter.readingTime}
+              {frontMatter.readingLabel}
             </span>
           </div>
         </aside>
@@ -54,6 +57,11 @@ const Article = ({
                   historyUrl={frontMatter.pangramHistoryUrl}
                 />
               )}
+            </div>
+            <div className="mt-3 text-sm tracking-wide text-secondary lg:hidden">
+              <time dateTime={frontMatter.published}>{formatDate(frontMatter.published)}</time>
+              {' — '}
+              {frontMatter.readingLabel}
             </div>
             {frontMatter.description && (
               <p className="mt-4 w-full max-w-full text-base text-secondary leading-relaxed md:max-w-3xl md:text-lg">

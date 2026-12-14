@@ -1,6 +1,7 @@
+import ArchivePosition from '../components/article/ArchivePosition';
 import StructuredData from '../components/seo/StructuredData';
 import ArticleList from '../components/article/ArticleList';
-import { getPublishedPostMetadata, sortPostsByDateDescending } from '../utils/mdxUtils';
+import { getPublishedPostMetadata } from '../utils/mdxUtils';
 import { buildHomeSchema, buildMetadata } from '../utils/seo';
 
 const homeDescription =
@@ -13,11 +14,12 @@ export const metadata = buildMetadata({
 });
 
 export default function Homepage() {
-  const posts = sortPostsByDateDescending(getPublishedPostMetadata());
+  const posts = getPublishedPostMetadata();
 
   return (
     <section className="pb-16 relative">
       <StructuredData data={buildHomeSchema(posts)} />
+      <ArchivePosition />
 
       <header className="mb-12 pt-6 md:pt-10 max-w-3xl">
         <p className="text-xs tracking-[0.3em] uppercase text-accent-dark mb-4">

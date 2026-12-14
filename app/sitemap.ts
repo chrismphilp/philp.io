@@ -1,5 +1,5 @@
 import type { MetadataRoute } from 'next';
-import { getPosts, sortPostsByDateDescending } from '../utils/mdxUtils';
+import { getPublishedPosts, postSlugFromPath, type PostMeta } from '../utils/mdxUtils';
 import {
   articleCollections,
   buildAbsoluteUrl,
@@ -9,63 +9,46 @@ import {
 
 export const dynamic = 'force-static';
 
-const markdownImagePattern = /!\[[^\]]*]\(([^)\s]+)(?:\s+["'][^"']*["'])?\)/g;
-const htmlImagePattern = /<img[^>]+src=["']([^"']+)["'][^>]*>/g;
-
-const extractImageUrls = (content: string) => {
-  const imageUrls = new Set<string>();
-
-  for (const match of content.matchAll(markdownImagePattern)) {
-    const src = match[1];
-
-    if (!src || src.startsWith('data:')) {
-      continue;
-    }
-
-    imageUrls.add(buildAbsoluteUrl(src));
-  }
-
-  for (const match of content.matchAll(htmlImagePattern)) {
-    const src = match[1];
-
-    if (!src || src.startsWith('data:')) {
-      continue;
-    }
-
-    imageUrls.add(buildAbsoluteUrl(src));
-  }
-
-  return [...imageUrls];
-};
+function latestChange(posts: PostMeta[]) {
+  const latest = posts.reduce<string | undefined>(
+    (latest, { data }) => (!latest || data.updated > latest ? data.updated : latest),
+    undefined,
+  );
+  return latest ? new Date(latest) : undefined;
+}
 
 export default function sitemap(): MetadataRoute.Sitemap {
-  const publishedPosts = sortPostsByDateDescending(
-    getPosts().filter((post) => !post.data.draft),
-  );
+  const publishedPosts = getPublishedPosts();
 
   return [
     {
       url: buildAbsoluteUrl('/'),
-      lastModified: publishedPosts[0]?.data.lastModified,
+      lastModified: latestChange(publishedPosts),
       changeFrequency: 'daily',
       images: [buildAbsoluteUrl(siteConfig.socialImage.url)],
       priority: 1,
     },
     ...Object.values(articleCollections).map(({ pathname }) => ({
       url: buildAbsoluteUrl(pathname),
-      lastModified: publishedPosts.find(
-        (post) => getCategoryCollection(post.data.category).pathname === pathname,
-      )?.data.lastModified,
+      lastModified: latestChange(
+        publishedPosts.filter(
+          (post) => getCategoryCollection(post.data.category).pathname === pathname,
+        ),
+      ),
       changeFrequency: 'weekly' as const,
       images: [buildAbsoluteUrl(siteConfig.socialImage.url)],
       priority: 0.8,
     })),
     ...publishedPosts.map((post) => {
-      const images = extractImageUrls(post.content);
+      const images = [
+        ...new Set(
+          post.images.filter((src) => !src.startsWith('data:')).map(buildAbsoluteUrl),
+        ),
+      ];
 
       return {
-        url: buildAbsoluteUrl(`/articles/${post.filePath.replace(/\.mdx?$/, '')}`),
-        lastModified: post.data.lastModified,
+        url: buildAbsoluteUrl(`/articles/${postSlugFromPath(post.filePath)}`),
+        lastModified: new Date(post.data.updated),
         changeFrequency: 'monthly' as const,
         priority: 0.7,
         ...(images.length ? { images } : {}),

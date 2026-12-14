@@ -1,22 +1,14 @@
 import { createHash } from 'node:crypto';
-import fs from 'fs';
-import path from 'path';
+import fs from 'node:fs';
+import path from 'node:path';
 import matter from 'gray-matter';
-import readingTime from 'reading-time';
+import { cache } from 'react';
 import { z } from 'zod';
 import { ArticleData, ArticleType } from '../components/types';
-import { articleWordCount } from './articleWordCount';
+import { articleStats } from './articleStats';
 
-// ARTICLES_PATH is useful when you want to get the path to a specific file
-export const ARTICLES_PATH = path.join(process.cwd(), 'articles');
-
+const ARTICLES_PATH = path.join(process.cwd(), 'articles');
 export const QUOTES_PATH = path.join(process.cwd(), 'app/quotes');
-
-// postFilePaths is the list of all mdx files inside the POSTS_PATH directory
-export const articleFilePaths = fs
-  .readdirSync(ARTICLES_PATH)
-  // Only include md(x) files
-  .filter((path) => /\.mdx?$/.test(path));
 
 export type PostMeta = {
   data: ArticleData;
@@ -25,6 +17,7 @@ export type PostMeta = {
 
 export type PostData = PostMeta & {
   content: string;
+  images: string[];
 };
 
 export const postSlugFromPath = (filePath: string) => filePath.replace(/\.mdx?$/, '');
@@ -34,101 +27,98 @@ const verifiedWithoutReport: Record<string, string> = {
   'ufc-eye-pokes.mdx': '870284572491acfa6dd8726053f9042efa05ac85ba2da14a98567808302fe16c',
 };
 
-const FrontmatterSchema = z.object({
-  title: z.string(),
-  description: z
-    .string()
-    .nullable()
-    .transform((val) => val ?? ''),
-  date: z.string(),
-  category: z.nativeEnum(ArticleType),
-  draft: z.boolean().optional().default(false),
-  pangramHistoryUrl: z
-    .url()
-    .regex(
-      /^https:\/\/(?:www\.)?pangram\.com\/history\/[\w-]+\/?(?:[?#].*)?$/i,
-      'Expected a Pangram history report',
-    )
-    .optional(),
-});
-
-const buildPostData = (filePath: string): PostData => {
-  const fullPath = path.join(ARTICLES_PATH, filePath);
-  const source = fs.readFileSync(fullPath);
-  const { content, data } = matter(source);
-  const validatedData = FrontmatterSchema.parse(data);
-  const verifiedBodyHash = verifiedWithoutReport[filePath];
-  const pangramVerified = Boolean(
-    validatedData.pangramHistoryUrl ||
-    (verifiedBodyHash &&
-      createHash('sha256').update(content.trim()).digest('hex') === verifiedBodyHash),
-  );
-
-  return {
-    content,
-    data: {
-      ...validatedData,
-      pangramVerified,
-      lastModified: new Date(validatedData.date).toISOString(),
-      wordCount: articleWordCount(content),
-      readingTime: readingTime(content).text,
-    } as ArticleData,
-    filePath,
-  };
-};
-
-export const getPostMetadata = (): PostMeta[] =>
-  articleFilePaths.map((filePath) => {
-    const { data } = buildPostData(filePath);
-
-    return {
-      data,
-      filePath,
-    };
+const FrontmatterSchema = z
+  .object({
+    title: z.string(),
+    description: z
+      .string()
+      .nullable()
+      .transform((val) => val ?? ''),
+    published: z.iso.date(),
+    updated: z.iso.date(),
+    category: z.enum(ArticleType),
+    draft: z.boolean().optional().default(false),
+    pangramHistoryUrl: z
+      .url()
+      .regex(
+        /^https:\/\/(?:www\.)?pangram\.com\/history\/[\w-]+\/?(?:[?#].*)?$/i,
+        'Expected a Pangram history report',
+      )
+      .optional(),
+    pangramBodySha256: z
+      .string()
+      .regex(/^[a-f0-9]{64}$/)
+      .optional(),
+  })
+  .refine(({ published, updated }) => updated >= published, {
+    message: 'Update date must be on or after publication',
+    path: ['updated'],
   });
 
-export const getPublishedPostMetadata = (): PostMeta[] =>
-  getPostMetadata().filter((post) => !post.data.draft);
-
-export const getPosts = (): PostData[] =>
-  articleFilePaths.map((filePath) => buildPostData(filePath));
-
-const getArticleFilePathBySlug = (slug: string) =>
-  articleFilePaths.find((filePath) => postSlugFromPath(filePath) === slug);
-
-export const getPostBySlug = (slug: string): PostData | null => {
-  const filePath = getArticleFilePathBySlug(slug);
-
-  if (!filePath) {
-    return null;
+function parsePost(filePath: string, source: string): PostData {
+  const { content, data } = matter(source);
+  const { pangramHistoryUrl, pangramBodySha256, ...post } = FrontmatterSchema.parse(data);
+  const expectedHash = pangramHistoryUrl ? pangramBodySha256 : verifiedWithoutReport[filePath];
+  const pangramVerified = Boolean(
+    expectedHash && createHash('sha256').update(content.trim()).digest('hex') === expectedHash,
+  );
+  if (!pangramVerified && (pangramHistoryUrl || pangramBodySha256 || expectedHash)) {
+    console.warn(
+      `Pangram badge hidden for ${filePath}. Recheck the article body before publishing.`,
+    );
   }
 
-  return buildPostData(filePath);
-};
-
-export const getPublishedPostBySlug = (slug: string): PostData | null => {
-  const post = getPostBySlug(slug);
-
-  if (!post || post.data.draft) {
-    return null;
-  }
-
-  return post;
-};
-
-export const sortPostsByDateDescending = <T extends PostMeta>(posts: T[]) =>
-  [...posts].sort((post1, post2) => (post1.data.date > post2.data.date ? -1 : 1));
-
-export const getAdjacentPublishedPosts = (slug: string) => {
-  const posts = sortPostsByDateDescending(getPublishedPostMetadata());
-  const index = posts.findIndex((post) => postSlugFromPath(post.filePath) === slug);
-
-  if (index === -1) {
-    return { older: null, newer: null };
-  }
-
+  const { wordCount, readingLabel, images } = articleStats(content);
   return {
-    older: posts[index + 1] ?? null,
-    newer: posts[index - 1] ?? null,
+    content,
+    images,
+    data: {
+      ...post,
+      pangramVerified,
+      pangramHistoryUrl: pangramVerified ? pangramHistoryUrl : undefined,
+      wordCount,
+      readingLabel,
+    },
+    filePath,
   };
-};
+}
+
+function buildIndex() {
+  const posts = fs
+    .readdirSync(ARTICLES_PATH)
+    .filter((file) => /\.mdx?$/.test(file))
+    .map((file) => parsePost(file, fs.readFileSync(path.join(ARTICLES_PATH, file), 'utf8')))
+    .filter((post) => !post.data.draft)
+    .sort(
+      (a, b) =>
+        b.data.published.localeCompare(a.data.published) ||
+        a.filePath.localeCompare(b.filePath),
+    );
+  const metadata = posts.map(({ data, filePath }) => ({ data, filePath }));
+  const positions = new Map(posts.map(({ filePath }, i) => [postSlugFromPath(filePath), i]));
+  return { posts, metadata, positions };
+}
+
+// Share a single index within a static build worker. Dev requests must see edits.
+let buildIndexCache: ReturnType<typeof buildIndex> | undefined;
+const requestIndex = cache(buildIndex);
+function getIndex() {
+  if (process.env.NODE_ENV !== 'production') return requestIndex();
+  return (buildIndexCache ??= buildIndex());
+}
+
+export const getPublishedPosts = () => getIndex().posts;
+export const getPublishedPostMetadata = () => getIndex().metadata;
+
+export function getPublishedPostBySlug(slug: string): PostData | null {
+  const { posts, positions } = getIndex();
+  const index = positions.get(slug);
+  return index === undefined ? null : posts[index];
+}
+
+export function getAdjacentPublishedPosts(slug: string) {
+  const { metadata, positions } = getIndex();
+  const index = positions.get(slug);
+  if (index === undefined) return { older: null, newer: null };
+  return { older: metadata[index + 1] ?? null, newer: metadata[index - 1] ?? null };
+}

@@ -1,11 +1,11 @@
 export type ArticleData = {
   title: string;
   description: string;
-  date: string;
-  lastModified: string;
+  published: string;
+  updated: string;
   category: ArticleType;
   wordCount: number;
-  readingTime: string;
+  readingLabel: string;
   draft: boolean;
   pangramVerified: boolean;
   pangramHistoryUrl?: string;
