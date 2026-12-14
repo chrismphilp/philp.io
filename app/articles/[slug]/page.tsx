@@ -39,8 +39,7 @@ const components = {
       {...(props as unknown as React.ComponentProps<typeof ExportedImage>)}
       src={(props.src as string) || ''}
       alt={props.alt || ''}
-      // Blur placeholders fetch a separate thumbnail even for offscreen photos.
-      placeholder="empty"
+      placeholder="blur"
       loading={props.loading ?? 'lazy'}
       role="img"
       // Match gutters and column caps; sizes uses the initial 16px font size,
