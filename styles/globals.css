@@ -222,6 +222,13 @@
     font-size: 0.85rem;
     line-height: 1.35;
   }
+  .footnotes a[data-footnote-backref] {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    min-width: 1.75rem;
+    min-height: 1.75rem;
+  }
   .footnotes > hr {
     margin: 1.5rem 0 0.75rem;
     border-color: #BFB0A3;
