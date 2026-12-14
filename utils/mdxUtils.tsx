@@ -35,7 +35,7 @@ const FrontmatterSchema = z
       .nullable()
       .transform((val) => val ?? ''),
     published: z.iso.date(),
-    updated: z.iso.date().optional(),
+    updated: z.iso.date(),
     category: z.enum(ArticleType),
     draft: z.boolean().optional().default(false),
     pangramHistoryUrl: z
@@ -50,7 +50,6 @@ const FrontmatterSchema = z
       .regex(/^[a-f0-9]{64}$/)
       .optional(),
   })
-  .transform((post) => ({ ...post, updated: post.updated ?? post.published }))
   .refine(({ published, updated }) => updated >= published, {
     message: 'Update date must be on or after publication',
     path: ['updated'],

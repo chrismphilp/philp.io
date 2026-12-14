@@ -17,7 +17,7 @@ Article navigation also caches the HTML of visited pages for offline reading. Ph
 
 ## Article metadata
 
-Use quoted ISO dates in frontmatter. Set `published` to the original publication date. The blog defaults `updated` to `published`, so only add `updated` when revising an article. The archive stays in publication order. The sitemap uses the latest revision for each collection. Photo-only articles show a photo count in place of a reading estimate.
+Every article and draft requires both `published` and `updated` as quoted ISO dates. Set both to the original publication date. When revising an article, change only `updated` to the revision date. The archive stays in publication order. The sitemap uses the latest revision for each collection. Photo-only articles show a photo count in place of a reading estimate.
 
 Each static build worker indexes published posts once. Development uses a request-scoped index so changes appear on refresh. See [the publishing instructions](AGENTS.md) for recording Pangram results. Editing the body hides the badge until its verification is renewed.
 
