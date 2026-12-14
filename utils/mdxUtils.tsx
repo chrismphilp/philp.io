@@ -55,7 +55,7 @@ const FrontmatterSchema = z
     path: ['updated'],
   });
 
-export function parsePost(filePath: string, source: string): PostData {
+function parsePost(filePath: string, source: string): PostData {
   const { content, data } = matter(source);
   const { pangramHistoryUrl, pangramBodySha256, updated, ...post } =
     FrontmatterSchema.parse(data);

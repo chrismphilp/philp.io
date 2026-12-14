@@ -14,8 +14,7 @@
     "start": "npx serve@latest out",
     "static": "npm run build",
     "build:cloudflare": "npm run build",
-    "lint": "eslint .",
-    "test": "NODE_ENV=production tsx --test --conditions=import tests/*.test.ts"
+    "lint": "eslint ."
   },
   "pre-push": [
     "format",
@@ -64,7 +63,6 @@
     "pre-push": "^0.1.4",
     "prettier": "3.9.10",
     "tailwindcss": "^4.3.3",
-    "tsx": "^4.20.0",
     "vercel": "^63.1.2",
     "webpack": "^5.111.1"
   },

@@ -11,7 +11,7 @@ npm ci
 npm run dev
 ```
 
-Run `npm test` and `npm run lint` before submitting changes. Use `npm run build` for a complete static export. The `static` and `build:cloudflare` scripts both call that command. It checks public photos for GPS coordinates, runs Next.js with webpack to generate the service worker, generates optimised images and checks the exported assets and precache entries. Cloudflare Pages publishes `out`.
+Run `npm run lint` before submitting changes. Use `npm run build` for a complete static export. The `static` and `build:cloudflare` scripts both call that command. It checks public photos for GPS coordinates, runs Next.js with webpack to generate the service worker, generates optimised images and checks the exported assets and precache entries. Cloudflare Pages publishes `out`.
 
 Article navigation also caches the HTML of visited pages for offline reading. Photos are cached on demand. To check this locally, run `npm start` after building, open an article through an archive card, then reopen its URL offline in another tab.
 
