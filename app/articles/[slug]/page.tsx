@@ -103,8 +103,8 @@ export async function generateMetadata(props: { params: Promise<{ slug: string }
     description: post.data.description,
     pathname: `/articles/${params.slug}`,
     type: 'article',
-    publishedTime: new Date(post.data.date).toISOString(),
-    modifiedTime: post.data.lastModified,
+    publishedTime: new Date(post.data.published).toISOString(),
+    modifiedTime: new Date(post.data.updated).toISOString(),
     section: post.data.category,
   });
 }

@@ -10,10 +10,11 @@ import {
 export const dynamic = 'force-static';
 
 function latestChange(posts: PostMeta[]) {
-  return posts.reduce<string | undefined>(
-    (latest, { data }) => (!latest || data.lastModified > latest ? data.lastModified : latest),
+  const latest = posts.reduce<string | undefined>(
+    (latest, { data }) => (!latest || data.updated > latest ? data.updated : latest),
     undefined,
   );
+  return latest ? new Date(latest) : undefined;
 }
 
 export default function sitemap(): MetadataRoute.Sitemap {
@@ -47,7 +48,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
 
       return {
         url: buildAbsoluteUrl(`/articles/${postSlugFromPath(post.filePath)}`),
-        lastModified: post.data.lastModified,
+        lastModified: new Date(post.data.updated),
         changeFrequency: 'monthly' as const,
         priority: 0.7,
         ...(images.length ? { images } : {}),

@@ -11,17 +11,17 @@ const ArticleCard = ({ post }: { post: PostMeta }) => {
       <Link className="group block py-6 relative" href={link} prefetch={false}>
         <div className="absolute left-0 top-0 bottom-0 hidden md:flex flex-col items-center">
           <time
-            dateTime={post.data.date}
+            dateTime={post.data.published}
             className="vertical-text text-xs tracking-wider opacity-70 dark:opacity-90 transform rotate-180"
           >
-            {formatDate(post.data.date)}
+            {formatDate(post.data.published)}
           </time>
           <div className="flex-grow border-l border-accent-subtle mt-4"></div>
         </div>
 
         <div className="md:ml-10">
           <div className="text-accent-dark text-xs md:hidden mb-2 tracking-wider">
-            {formatDate(post.data.date)} — {post.data.readingLabel}
+            {formatDate(post.data.published)} — {post.data.readingLabel}
           </div>
 
           <span className="block text-primary text-xl md:text-2xl mb-2 group-hover:text-accent-highlight transition-colors duration-300 font-light tracking-wide">

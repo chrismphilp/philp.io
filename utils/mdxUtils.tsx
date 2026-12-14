@@ -34,7 +34,7 @@ const FrontmatterSchema = z
       .string()
       .nullable()
       .transform((val) => val ?? ''),
-    date: z.iso.date(),
+    published: z.iso.date(),
     updated: z.iso.date().optional(),
     category: z.enum(ArticleType),
     draft: z.boolean().optional().default(false),
@@ -50,15 +50,15 @@ const FrontmatterSchema = z
       .regex(/^[a-f0-9]{64}$/)
       .optional(),
   })
-  .refine(({ date, updated }) => !updated || updated >= date, {
+  .transform((post) => ({ ...post, updated: post.updated ?? post.published }))
+  .refine(({ published, updated }) => updated >= published, {
     message: 'Update date must be on or after publication',
     path: ['updated'],
   });
 
 function parsePost(filePath: string, source: string): PostData {
   const { content, data } = matter(source);
-  const { pangramHistoryUrl, pangramBodySha256, updated, ...post } =
-    FrontmatterSchema.parse(data);
+  const { pangramHistoryUrl, pangramBodySha256, ...post } = FrontmatterSchema.parse(data);
   const expectedHash = pangramHistoryUrl ? pangramBodySha256 : verifiedWithoutReport[filePath];
   const pangramVerified = Boolean(
     expectedHash && createHash('sha256').update(content.trim()).digest('hex') === expectedHash,
@@ -77,7 +77,6 @@ function parsePost(filePath: string, source: string): PostData {
       ...post,
       pangramVerified,
       pangramHistoryUrl: pangramVerified ? pangramHistoryUrl : undefined,
-      lastModified: new Date(updated ?? post.date).toISOString(),
       wordCount,
       readingLabel,
     },
@@ -92,7 +91,9 @@ function buildIndex() {
     .map((file) => parsePost(file, fs.readFileSync(path.join(ARTICLES_PATH, file), 'utf8')))
     .filter((post) => !post.data.draft)
     .sort(
-      (a, b) => b.data.date.localeCompare(a.data.date) || a.filePath.localeCompare(b.filePath),
+      (a, b) =>
+        b.data.published.localeCompare(a.data.published) ||
+        a.filePath.localeCompare(b.filePath),
     );
   const metadata = posts.map(({ data, filePath }) => ({ data, filePath }));
   const positions = new Map(posts.map(({ filePath }, i) => [postSlugFromPath(filePath), i]));
