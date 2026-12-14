@@ -1,3 +1,5 @@
+import path from 'node:path';
+import sharp from 'sharp';
 import { MDXRemote } from 'next-mdx-remote/rsc';
 import { notFound } from 'next/navigation';
 import Article from '../../../components/article/Article';
@@ -13,7 +15,6 @@ import {
 import StructuredData from '../../../components/seo/StructuredData';
 import rehypeAutolinkHeadings from 'rehype-autolink-headings';
 import rehypeSlug from 'rehype-slug';
-import rehypeImgSize from 'rehype-img-size';
 import rehypePrettyCode from 'rehype-pretty-code';
 import remarkGfm from 'remark-gfm';
 import ExportedImage from 'next-image-export-optimizer';
@@ -31,12 +32,19 @@ import {
   buildMetadata,
 } from '../../../utils/seo';
 
-const components = {
-  img: (props: React.ImgHTMLAttributes<HTMLImageElement>) => (
+async function ArticleImage(props: React.ImgHTMLAttributes<HTMLImageElement>) {
+  const { src } = props;
+  if (typeof src !== 'string' || !src.startsWith('/')) {
+    throw new Error('Article images must use absolute paths within public/');
+  }
+  const { autoOrient } = await sharp(path.join('public', src)).metadata();
+  return (
     <ExportedImage
       className="mx-auto"
       {...(props as unknown as React.ComponentProps<typeof ExportedImage>)}
-      src={(props.src as string) || ''}
+      src={src}
+      width={autoOrient.width}
+      height={autoOrient.height}
       alt={props.alt || ''}
       priority={props.loading === 'eager'}
       placeholder="blur"
@@ -46,7 +54,11 @@ const components = {
       // so the md article cap of 75ch at 18px becomes 84.375ch here.
       sizes="(min-width: 1280px) min(100ch, calc(100vw - 32rem)), (min-width: 1024px) min(96ch, calc(100vw - 28rem)), (min-width: 768px) min(84.375ch, calc(100vw - 6rem)), (min-width: 640px) min(65ch, calc(100vw - 3rem)), calc(100vw - 3rem)"
     />
-  ),
+  );
+}
+
+const components = {
+  img: ArticleImage,
   BrainrotLineChart: BrainrotLineChart,
   AnnualEyePokesChart,
   DeductionChart,
@@ -142,7 +154,6 @@ export default async function ArticlePage(props: { params: Promise<{ slug: strin
                     keepBackground: true,
                   },
                 ],
-                [rehypeImgSize, { dir: 'public' }],
                 // eslint-disable-next-line @typescript-eslint/no-explicit-any
               ] as any,
             },

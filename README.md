@@ -11,13 +11,21 @@ npm ci
 npm run dev
 ```
 
-For Cloudflare Pages, use `npm run build:cloudflare` and publish the `out` directory. This runs Next.js with webpack for the PWA plugin, then generates the optimized images needed by the static export. Run `npm run lint` before submitting changes.
+Run `npm test` and `npm run lint` before submitting changes. Use `npm run build` for a complete static export. The `static` and `build:cloudflare` scripts both call that command. It checks public photos for GPS coordinates, runs Next.js with webpack to generate the service worker, generates optimised images and checks the exported assets and precache entries. Cloudflare Pages publishes `out`.
+
+Article navigation also caches the HTML of visited pages for offline reading. Photos are cached on demand. To check this locally, run `npm start` after building, open an article through an archive card, then reopen its URL offline in another tab.
+
+## Article metadata
+
+Use quoted ISO dates in frontmatter. Keep `date` as the original publication date and set `updated` when an article is revised. The archive stays in publication order. The sitemap uses the latest revision for each collection. Photo-only articles show a photo count in place of a reading estimate.
+
+Each static build worker indexes published posts once. Development uses a request-scoped index so changes appear on refresh. See [the publishing instructions](AGENTS.md) for recording Pangram results. Editing the body hides the badge until its verification is renewed.
 
 ## Scroll restoration
 
 Home, Tech, Photography, and Misc render their complete article lists immediately. The archive is small and its metadata is already available at build time. Revealing ten cards at a time used to truncate the page during Back navigation: the browser clamped the saved position to the shorter list before the remaining cards appeared. Keep the full list height available so native Back, Forward, and reload restoration can work at every viewport size. Article links still disable prefetching, so displaying the archive does not download every article.
 
-The article footer's “All writing” link points to `/#post-<slug>`, targeting the current article's card in the complete Home archive. This also works for directly opened articles and after following previous/next links; it returns to the article's location in the list rather than a saved pixel position.
+The article footer's “All writing” link points to `/#post-<slug>`, targeting the current article's card in the complete Home archive. After the jump, `ArchivePosition` removes the fragment from that history entry so Chrome restores the reader's later scroll position on Back. Test by following “All writing”, scrolling to a different post, opening it and pressing Back.
 
 ## Header navigation
 
@@ -27,7 +35,7 @@ Put state and event handlers for an interactive control in its own client compon
 
 ## Article images
 
-Store each article's images in `public/articles/images/<article-slug>/`, matching the filename in `articles/` without `.mdx`. Reference them with absolute public URLs, for example `![Tram](/articles/images/top-of-the-film-reel/tram.jpg)`. Keep generated image variants out of Git; the build creates them automatically.
+Store each article's images in `public/articles/images/<article-slug>/`, matching the filename in `articles/` without `.mdx`. Reference them with absolute public URLs such as `![Tram](/articles/images/top-of-the-film-reel/tram.jpg)`. The sitemap links directly to these originals. Remove GPS metadata before committing photos and run `node scripts/check-photo-gps.mjs` to verify. The build creates the generated variants and service worker locally.
 
 ## Dependency maintenance
 
@@ -42,6 +50,8 @@ The dependency upgrade retains these compatibility constraints:
 | `@types/node` | 22.20.5 | Types match the Node 22 deployment baseline in `.nvmrc`. |
 | Linux native packages | Match their parent packages | SWC follows Next.js, Oxide follows Tailwind, and Sharp follows `sharp`. Lightning CSS stays at 1.32.0 because Tailwind 4.3.3 requires that version. |
 | `tar` under `@vercel/container` | 7.5.22 | A scoped override supplies security fixes while Vercel 63.1.2's container dependency pins 7.5.11. Remove the override when the upstream dependency includes the fixes. |
+| `serialize-javascript` under `@rollup/plugin-terser` | 7.1.5 | Workbox uses a plugin release that still requests 6.x. |
+| `postcss-selector-parser` under `@tailwindcss/typography` | 6.1.6 | Typography pins 6.0.10. Remove the override when the plugin includes the fixes. |
 
 Recheck these constraints when upgrading their parent packages. Validate with a clean install, lint, and the full Cloudflare build, then wait for the PR's Cloudflare check to succeed before treating the upgrade as deployment-ready.
 

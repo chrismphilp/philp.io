@@ -32,6 +32,8 @@ const nextConfig = {
 const withPWA = require('@ducanh2912/next-pwa').default({
   dest: 'public',
   disable: !prod,
+  // Cache the HTML too when Next navigates using only the route data.
+  cacheOnFrontEndNav: true,
   // Cache photos when viewed, rather than downloading the library on install.
   publicExcludes: [
     '!noprecache/**/*',

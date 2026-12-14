@@ -5,7 +5,7 @@ export type ArticleData = {
   lastModified: string;
   category: ArticleType;
   wordCount: number;
-  readingTime: string;
+  readingLabel: string;
   draft: boolean;
   pangramVerified: boolean;
   pangramHistoryUrl?: string;
